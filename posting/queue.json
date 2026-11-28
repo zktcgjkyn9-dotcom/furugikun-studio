@@ -2495,7 +2495,7 @@
     "text": "ちょ、ちょっと待って…\nカーハート キャンバス地のペインターパンツ\nワタリ27cm・裾幅20.5cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #ペインターパンツ\n音声：VOICEVOX:白上虎太郎",
     "pattern": "コメディ型",
     "scheduled_at": "2026-12-27T19:30:00+09:00",
-    "status": "awaiting_approval",
+    "status": "superseded",
     "attempts": 0,
     "error": null
   },
@@ -2507,7 +2507,7 @@
     "angle": "お得",
     "text": "カーハートを300円から狙えるチャンス。\nキャンバス地のペインターパンツ／ワタリ27cm・裾幅20.5cm\nhttps://jp.mercari.com/item/m23183148663 #古着 #Carhartt",
     "scheduled_at": "2026-11-28T21:00:00+09:00",
-    "status": "awaiting_approval",
+    "status": "superseded",
     "attempts": 0,
     "error": null
   },
@@ -2520,7 +2520,7 @@
     "text": "えっ、リーバイスが300円スタート！？\nリーバイス デニム地のジーンズ その他（黒）\nワタリ25cm・裾幅17cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Levi's #リーバイス #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
     "pattern": "価格訴求型",
     "scheduled_at": "2026-11-29T02:20:44.513995+09:00",
-    "status": "awaiting_approval",
+    "status": "superseded",
     "attempts": 0,
     "error": null
   },
@@ -2532,7 +2532,7 @@
     "angle": "お得",
     "text": "リーバイスを300円から狙えるチャンス。\nデニム地のジーンズ その他／ワタリ25cm・裾幅17cm\nhttps://jp.mercari.com/item/m24781774773 #古着 #Levi's",
     "scheduled_at": "2026-11-29T08:30:00+09:00",
-    "status": "awaiting_approval",
+    "status": "superseded",
     "attempts": 0,
     "error": null
   },
@@ -2545,7 +2545,7 @@
     "text": "このリーバイス、いくらから始まると思う？\nリーバイス デニム地のジーンズ その他（黒）\nワタリ24cm・裾幅15cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Levi's #リーバイス #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
     "pattern": "問いかけ型",
     "scheduled_at": "2026-11-29T02:20:44.516276+09:00",
-    "status": "awaiting_approval",
+    "status": "superseded",
     "attempts": 0,
     "error": null
   },
@@ -2557,7 +2557,7 @@
     "angle": "価格",
     "text": "【300円スタート】\nリーバイス デニム地のジーンズ その他（黒）\nこの価格から狙えます。\nhttps://jp.mercari.com/item/m44819178492 #古着 #Levi's",
     "scheduled_at": "2026-11-29T12:30:00+09:00",
-    "status": "awaiting_approval",
+    "status": "superseded",
     "attempts": 0,
     "error": null
   },
@@ -2583,7 +2583,7 @@
     "text": "えっ、リーバイスが300円スタート！？\nリーバイス デニム地のジーンズ その他\nワタリ23cm・裾幅16cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Levi's #リーバイス #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
     "pattern": "価格訴求型",
     "scheduled_at": "2026-11-29T02:20:44.518253+09:00",
-    "status": "awaiting_approval",
+    "status": "superseded",
     "attempts": 0,
     "error": null
   },
@@ -2596,7 +2596,7 @@
     "text": "このカーハート、いくらから始まると思う？\nカーハート キャンバス地のペインターパンツ\nワタリ27cm・裾幅21cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #ペインターパンツ\n音声：VOICEVOX:白上虎太郎",
     "pattern": "問いかけ型",
     "scheduled_at": "2026-11-29T02:20:44.521045+09:00",
-    "status": "awaiting_approval",
+    "status": "superseded",
     "attempts": 0,
     "error": null
   },
@@ -2700,6 +2700,71 @@
     "text": "えっ、リーバイスが300円スタート！？\nリーバイス デニム地のジーンズ その他（黒）\nワタリ24cm・裾幅15cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Levi's #リーバイス #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
     "pattern": "価格訴求型",
     "scheduled_at": "2026-11-29T19:55:32.486537+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "29174aa6",
+    "item_id": "m23183148663",
+    "platform": "tiktok",
+    "variant_key": "2026-11-28T14:46:04",
+    "video": "outputs/m23183148663/furugikun_m23183148663.mp4",
+    "text": "このカーハート、いくらから始まると思う？\nカーハート キャンバス地のペインターパンツ\nワタリ27cm・裾幅20.5cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #ペインターパンツ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "問いかけ型",
+    "scheduled_at": "2026-11-29T23:57:05.339166+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "b367235c",
+    "item_id": "m24781774773",
+    "platform": "tiktok",
+    "variant_key": "2026-11-28T14:48:34",
+    "video": "outputs/m24781774773/furugikun_m24781774773.mp4",
+    "text": "ちょ、ちょっと待って…\nリーバイス デニム地のジーンズ その他（黒）\nワタリ25cm・裾幅17cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Levi's #リーバイス #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "コメディ型",
+    "scheduled_at": "2026-11-29T23:57:05.340078+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "a1229d83",
+    "item_id": "m44819178492",
+    "platform": "tiktok",
+    "variant_key": "2026-11-28T14:51:51",
+    "video": "outputs/m44819178492/furugikun_m44819178492.mp4",
+    "text": "えっ、リーバイスが300円スタート！？\nリーバイス デニム地のジーンズ その他（黒）\nワタリ24cm・裾幅15cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Levi's #リーバイス #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "価格訴求型",
+    "scheduled_at": "2026-11-29T23:57:05.343740+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "2aa61a87",
+    "item_id": "m63903906314",
+    "platform": "tiktok",
+    "variant_key": "2026-11-28T14:54:38",
+    "video": "outputs/m63903906314/furugikun_m63903906314.mp4",
+    "text": "このリーバイス、いくらから始まると思う？\nリーバイス デニム地のジーンズ その他\nワタリ23cm・裾幅16cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Levi's #リーバイス #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "問いかけ型",
+    "scheduled_at": "2026-11-29T23:57:05.345402+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "05886487",
+    "item_id": "m95438861364",
+    "platform": "tiktok",
+    "variant_key": "2026-11-28T14:57:04",
+    "video": "outputs/m95438861364/furugikun_m95438861364.mp4",
+    "text": "ちょ、ちょっと待って…\nカーハート キャンバス地のペインターパンツ\nワタリ27cm・裾幅21cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #ペインターパンツ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "コメディ型",
+    "scheduled_at": "2026-11-29T23:57:05.348951+09:00",
     "status": "awaiting_approval",
     "attempts": 0,
     "error": null
