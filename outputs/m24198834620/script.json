@@ -1,6 +1,6 @@
 {
-  "pattern": "rare",
-  "pattern_name": "希少性訴求型",
+  "pattern": "price",
+  "pattern_name": "価格訴求型",
   "candidates": [
     "price",
     "rare",
@@ -12,7 +12,7 @@
     "hype"
   ],
   "speaker": "白上虎太郎",
-  "total_sec": 24.25,
+  "total_sec": 25.52,
   "bgm": {
     "type": "auto",
     "bpm": 84,
@@ -22,25 +22,25 @@
     {
       "gesture": "hook",
       "kind": "hook",
-      "voice": "ヴィンテージの、リーバイス！",
-      "caption": "ヴィンテージの\nリーバイス！",
+      "voice": "えっ、リーバイスが、300円スタート！？",
+      "caption": "リーバイスが\n300円スタート！？",
       "expr": "驚き",
       "style": "わーい",
-      "speed": 1.1,
-      "intonation": 1.55,
-      "volume": 1.0,
+      "speed": 1.05,
+      "intonation": 1.6,
+      "volume": 1.15,
       "pause": 0.18,
       "telop": "big",
       "shot": "full",
       "sfx": "pop",
       "start": 0.35,
-      "end": 2.27
+      "end": 3.806
     },
     {
-      "gesture": "hold",
-      "kind": "hold",
-      "voice": "デニム地のジーンズ その他。古着ならではの一本。",
-      "caption": "デニム地のジーンズ その他\n古着ならではの一本",
+      "gesture": "point",
+      "kind": "point",
+      "voice": "リーバイスの、デニム地のジーンズ その他。",
+      "caption": "リーバイス\nデニム地のジーンズ その他",
       "expr": "通常",
       "style": "ふつう",
       "speed": 1.1,
@@ -50,25 +50,8 @@
       "telop": "sub",
       "shot": "full2",
       "sfx": "whoosh",
-      "start": 2.45,
-      "end": 6.236666666666666
-    },
-    {
-      "gesture": "detail",
-      "kind": "detail",
-      "voice": "タグまわりも、チェックしてみて。",
-      "caption": "タグまわりも\nチェック",
-      "expr": "通常",
-      "style": "ふつう",
-      "speed": 1.1,
-      "intonation": 1.25,
-      "volume": 1.0,
-      "pause": 0.18,
-      "telop": "sub",
-      "shot": "top",
-      "sfx": "shutter",
-      "start": 6.416666666666666,
-      "end": 8.581999999999999
+      "start": 3.986,
+      "end": 7.207333333333334
     },
     {
       "gesture": "explain",
@@ -84,14 +67,31 @@
       "telop": "sub",
       "shot": "full3",
       "sfx": null,
-      "start": 8.761999999999999,
-      "end": 13.679333333333332
+      "start": 7.387333333333333,
+      "end": 12.304666666666666
+    },
+    {
+      "gesture": "detail",
+      "kind": "detail",
+      "voice": "一押しは、デニムの、いい色落ち！",
+      "caption": "一押しは\nデニムの色落ち！",
+      "expr": "自信のある表情",
+      "style": "ふつう",
+      "speed": 1.1,
+      "intonation": 1.35,
+      "volume": 1.0,
+      "pause": 0.18,
+      "telop": "sub",
+      "shot": "knee",
+      "sfx": "shutter",
+      "start": 12.484666666666666,
+      "end": 15.407333333333332
     },
     {
       "gesture": "price",
       "kind": "price",
-      "voice": "なんと、300円スタート！",
-      "caption": "¥300スタート！",
+      "voice": "この価格から狙えるチャンス、見逃せない！",
+      "caption": "¥300から\n狙える！",
       "expr": "驚き",
       "style": "わーい",
       "speed": 1.0,
@@ -101,30 +101,13 @@
       "telop": "price",
       "shot": "full",
       "sfx": "drum",
-      "start": 14.129333333333332,
-      "end": 16.337333333333333
+      "start": 15.857333333333331,
+      "end": 18.875999999999998
     },
     {
       "gesture": "call",
       "kind": "call",
-      "voice": "細かい状態は、写真でチェックしてね！",
-      "caption": "細かい状態は\n写真でチェック！",
-      "expr": "笑顔",
-      "style": "ふつう",
-      "speed": 1.1,
-      "intonation": 1.25,
-      "volume": 1.0,
-      "pause": 0.25,
-      "telop": "sub",
-      "shot": "full",
-      "sfx": null,
-      "start": 16.587333333333333,
-      "end": 19.424666666666667
-    },
-    {
-      "gesture": "call",
-      "kind": "call",
-      "voice": "気になったら、プロフのリンクからチェックしてね！",
+      "voice": "リーバイスをお得に狙うなら、ふるぎコム！プロフのリンクからチェック！",
       "caption": "プロフのリンクから\nチェック！",
       "expr": "笑顔",
       "style": "ふつう",
@@ -135,8 +118,8 @@
       "telop": "sub",
       "shot": "full",
       "sfx": null,
-      "start": 19.674666666666667,
-      "end": 22.629333333333335
+      "start": 19.125999999999998,
+      "end": 23.904666666666664
     },
     {
       "gesture": "bye",
@@ -152,8 +135,8 @@
       "telop": "sub",
       "shot": "full",
       "sfx": null,
-      "start": 22.829333333333334,
-      "end": 23.448
+      "start": 24.104666666666663,
+      "end": 24.72333333333333
     }
   ],
   "chips": {
