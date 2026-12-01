@@ -1,2 +1,3 @@
 {"fetched_at": "2026-11-30T01:42:28+09:00", "status": "on_sale", "price_yen": 400, "start_price_yen": 300, "highest_bid_yen": 400, "total_bids": 2, "num_likes": 3, "num_comments": 0, "auction_end": "2026-12-01T20:34+09:00"}
 {"fetched_at": "2026-11-30T22:03:16+09:00", "status": "on_sale", "price_yen": 1000, "start_price_yen": 300, "highest_bid_yen": 1000, "total_bids": 5, "num_likes": 6, "num_comments": 0, "auction_end": "2026-12-01T20:34+09:00"}
+{"fetched_at": "2026-12-01T23:00:41+09:00", "status": "ended", "price_yen": 1188, "start_price_yen": 300, "highest_bid_yen": 1188, "total_bids": 6, "num_likes": 5, "num_comments": 0, "auction_end": null}
