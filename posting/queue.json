@@ -3370,7 +3370,7 @@
     "text": "このリーバイス、いくらから始まると思う？\nリーバイス デニム地のジーンズ その他（ネイビー）\nワタリ27cm・裾幅17.5cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Levi's #リーバイス #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
     "pattern": "問いかけ型",
     "scheduled_at": "2026-12-01T22:18:33.473815+09:00",
-    "status": "awaiting_approval",
+    "status": "superseded",
     "attempts": 0,
     "error": null
   },
@@ -3614,6 +3614,19 @@
     "text": "ちょ、ちょっと待って…\nリーバイス デニム地のジーンズ その他\nワタリ26cm・裾幅17cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Levi's #リーバイス #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
     "pattern": "コメディ型",
     "scheduled_at": "2026-12-02T04:12:54.479464+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "86575d5e",
+    "item_id": "m14938140667",
+    "platform": "tiktok",
+    "variant_key": "2026-12-01T10:38:57",
+    "video": "outputs/m14938140667/furugikun_m14938140667.mp4",
+    "text": "えっ、リーバイスが300円スタート！？\nリーバイス デニム地のジーンズ その他（ネイビー）\nワタリ27cm・裾幅17.5cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Levi's #リーバイス #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "価格訴求型",
+    "scheduled_at": "2026-12-02T19:38:58.064905+09:00",
     "status": "awaiting_approval",
     "attempts": 0,
     "error": null
