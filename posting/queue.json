@@ -4273,5 +4273,56 @@
     "status": "awaiting_approval",
     "attempts": 0,
     "error": null
+  },
+  {
+    "id": "2ce74b08",
+    "item_id": "m13330653606",
+    "platform": "tiktok",
+    "variant_key": "2026-12-04T19:01:05",
+    "video": "outputs/m13330653606/furugikun_m13330653606.mp4",
+    "text": "このリーバイス、いくらから始まると思う？\nリーバイス デニム地のジーンズ その他（グレー）\nワタリ26cm・裾幅16.5cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Levi's #リーバイス #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "問いかけ型",
+    "scheduled_at": "2026-12-06T04:04:28.464445+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "6d226fe2",
+    "item_id": "m13330653606",
+    "platform": "x",
+    "variant_key": "2026-12-04T19:01:05",
+    "angle": "特徴",
+    "text": "リーバイス デニム地のジーンズ その他（グレー）\nワタリ26cm・裾幅16.5cm。いい色落ちが出てます。\nhttps://jp.mercari.com/item/m13330653606 #古着 #Levi's",
+    "scheduled_at": "2026-12-06T12:30:00+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "842efbfd",
+    "item_id": "m88845789473",
+    "platform": "tiktok",
+    "variant_key": "2026-12-04T19:03:02",
+    "video": "outputs/m88845789473/furugikun_m88845789473.mp4",
+    "text": "えっ、リーバイスが300円スタート！？\nリーバイス デニム地のジーンズ その他\nワタリ25cm・裾幅16.5cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Levi's #リーバイス #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "価格訴求型",
+    "scheduled_at": "2026-12-06T04:04:28.469517+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "778731bc",
+    "item_id": "m91735632318",
+    "platform": "tiktok",
+    "variant_key": "2026-12-04T19:04:28",
+    "video": "outputs/m91735632318/furugikun_m91735632318.mp4",
+    "text": "オークション、12月6日の20時16分まで！\nリーバイス デニム地のジーンズ その他（黒）\nワタリ23cm・裾幅15cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Levi's #リーバイス #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "オークション訴求型",
+    "scheduled_at": "2026-12-06T04:04:28.469749+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
   }
 ]
