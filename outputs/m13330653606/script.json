@@ -1,6 +1,6 @@
 {
-  "pattern": "question",
-  "pattern_name": "問いかけ型",
+  "pattern": "price",
+  "pattern_name": "価格訴求型",
   "candidates": [
     "price",
     "rare",
@@ -12,7 +12,7 @@
     "hype"
   ],
   "speaker": "白上虎太郎",
-  "total_sec": 22.96,
+  "total_sec": 26.45,
   "bgm": {
     "type": "auto",
     "bpm": 92,
@@ -20,21 +20,21 @@
   },
   "scenes": [
     {
-      "gesture": "think",
-      "kind": "think",
-      "voice": "このリーバイス、いくらから始まると思う？",
-      "caption": "このリーバイス\nいくらから？",
-      "expr": "困り顔",
-      "style": "ふつう",
-      "speed": 1.1,
-      "intonation": 1.4,
-      "volume": 1.0,
+      "gesture": "hook",
+      "kind": "hook",
+      "voice": "えっ、リーバイスが、300円スタート！？",
+      "caption": "リーバイスが\n300円スタート！？",
+      "expr": "驚き",
+      "style": "わーい",
+      "speed": 1.05,
+      "intonation": 1.6,
+      "volume": 1.15,
       "pause": 0.18,
       "telop": "big",
       "shot": "full",
       "sfx": "pop",
       "start": 0.35,
-      "end": 3.432666666666667
+      "end": 3.806
     },
     {
       "gesture": "point",
@@ -50,8 +50,8 @@
       "telop": "sub",
       "shot": "full2",
       "sfx": "whoosh",
-      "start": 3.612666666666667,
-      "end": 7.186
+      "start": 3.986,
+      "end": 7.559333333333333
     },
     {
       "gesture": "explain",
@@ -67,14 +67,31 @@
       "telop": "sub",
       "shot": "full3",
       "sfx": null,
-      "start": 7.366,
-      "end": 12.55
+      "start": 7.739333333333333,
+      "end": 12.923333333333332
+    },
+    {
+      "gesture": "detail",
+      "kind": "detail",
+      "voice": "一押しは、グレーデニムの、いい色落ち！",
+      "caption": "一押しは\nグレーデニムの色落ち！",
+      "expr": "自信のある表情",
+      "style": "ふつう",
+      "speed": 1.1,
+      "intonation": 1.35,
+      "volume": 1.0,
+      "pause": 0.18,
+      "telop": "sub",
+      "shot": "knee",
+      "sfx": "shutter",
+      "start": 13.103333333333332,
+      "end": 16.33533333333333
     },
     {
       "gesture": "price",
       "kind": "price",
-      "voice": "正解は、300円スタート！",
-      "caption": "正解は\n¥300スタート！",
+      "voice": "この価格から狙えるチャンス、見逃せない！",
+      "caption": "¥300から\n狙える！",
       "expr": "驚き",
       "style": "わーい",
       "speed": 1.0,
@@ -84,30 +101,13 @@
       "telop": "price",
       "shot": "full",
       "sfx": "drum",
-      "start": 13.0,
-      "end": 15.528
+      "start": 16.78533333333333,
+      "end": 19.804
     },
     {
       "gesture": "call",
       "kind": "call",
-      "voice": "当たった人は、コメントで教えて！",
-      "caption": "当たったら\nコメントで！",
-      "expr": "笑顔",
-      "style": "わーい",
-      "speed": 1.1,
-      "intonation": 1.4,
-      "volume": 1.0,
-      "pause": 0.18,
-      "telop": "sub",
-      "shot": "full",
-      "sfx": null,
-      "start": 15.708,
-      "end": 18.14
-    },
-    {
-      "gesture": "call",
-      "kind": "call",
-      "voice": "気になったら、プロフのリンクからチェックしてね！",
+      "voice": "リーバイスをお得に狙うなら、ふるぎコム！プロフのリンクからチェック！",
       "caption": "プロフのリンクから\nチェック！",
       "expr": "笑顔",
       "style": "ふつう",
@@ -118,8 +118,8 @@
       "telop": "sub",
       "shot": "full",
       "sfx": null,
-      "start": 18.39,
-      "end": 21.34466666666667
+      "start": 20.054,
+      "end": 24.832666666666665
     },
     {
       "gesture": "bye",
@@ -135,8 +135,8 @@
       "telop": "sub",
       "shot": "full",
       "sfx": null,
-      "start": 21.544666666666668,
-      "end": 22.163333333333334
+      "start": 25.032666666666664,
+      "end": 25.65133333333333
     }
   ],
   "chips": {
