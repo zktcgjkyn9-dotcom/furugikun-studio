@@ -4542,5 +4542,57 @@
     "status": "awaiting_approval",
     "attempts": 0,
     "error": null
+  },
+  {
+    "id": "5d82796e",
+    "item_id": "m24822967148",
+    "platform": "tiktok",
+    "variant_key": "2026-12-05T18:48:45",
+    "video": "outputs/m24822967148/furugikun_m24822967148.mp4",
+    "text": "ヴィンテージのリーバイス！\nリーバイス デニム地のジーンズ その他\nワタリ29cm・裾幅21cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Levi's #リーバイス #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "希少性訴求型",
+    "scheduled_at": "2026-12-07T03:54:21.871361+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "01bfa75c",
+    "item_id": "m34787426108",
+    "platform": "tiktok",
+    "variant_key": "2026-12-05T18:50:24",
+    "video": "outputs/m34787426108/furugikun_m34787426108.mp4",
+    "text": "このリーバイス、いくらから始まると思う？\nリーバイス デニム地のジーンズ その他\nワタリ30cm・裾幅21cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Levi's #リーバイス #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "問いかけ型",
+    "scheduled_at": "2026-12-07T03:54:21.872695+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "dc995384",
+    "item_id": "m74815385577",
+    "platform": "tiktok",
+    "variant_key": "2026-12-05T18:52:24",
+    "video": "outputs/m74815385577/furugikun_m74815385577.mp4",
+    "text": "えっ、リーバイスが300円スタート！？\nリーバイス デニム地のジーンズ その他\nワタリ27cm・裾幅17.5cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Levi's #リーバイス #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "価格訴求型",
+    "scheduled_at": "2026-12-07T03:54:21.876214+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "5a800112",
+    "item_id": "m83931222237",
+    "platform": "tiktok",
+    "variant_key": "2026-12-05T18:54:21",
+    "video": "outputs/m83931222237/furugikun_m83931222237.mp4",
+    "text": "ヴィンテージのリーバイス！\nリーバイス デニム地のジーンズ その他\nワタリ27cm・裾幅21.5cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Levi's #リーバイス #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "希少性訴求型",
+    "scheduled_at": "2026-12-07T03:54:21.876986+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
   }
 ]
