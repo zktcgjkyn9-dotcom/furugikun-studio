@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T03:54:22+09:00",
+  "updated": "2026-12-06T05:48:32+09:00",
   "by_pattern": {
     "rare": {
       "name": "希少性訴求型",
@@ -19,11 +19,11 @@
     },
     "question": {
       "name": "問いかけ型",
-      "videos": 40,
+      "videos": 41,
       "posted": 0,
       "sold": 33,
       "like_gain": 295,
-      "bids": 589
+      "bids": 590
     },
     "comedy": {
       "name": "コメディ型",
