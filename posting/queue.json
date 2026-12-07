@@ -5007,5 +5007,30 @@
     "status": "awaiting_approval",
     "attempts": 0,
     "error": null
+  },
+  {
+    "id": "39a62961",
+    "item_id": "m55810606030",
+    "platform": "tiktok",
+    "variant_key": "2026-12-07T17:14:51",
+    "video": "outputs/m55810606030/furugikun_m55810606030.mp4",
+    "text": "ヴィンテージのリーバイス！\nリーバイス デニム地のジーンズ その他\nワタリ32cm・裾幅21cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Levi's #リーバイス #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "希少性訴求型",
+    "scheduled_at": "2026-12-09T02:14:51.913288+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "959e4186",
+    "item_id": "m55810606030",
+    "platform": "x",
+    "variant_key": "2026-12-07T17:14:51",
+    "angle": "終了告知",
+    "text": "⏰ 12月9日の20時18分終了\nリーバイス デニム地のジーンズ その他（300円スタート）\nhttps://jp.mercari.com/item/m55810606030 #古着 #Levi's",
+    "scheduled_at": "2026-12-08T21:00:00+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
   }
 ]
