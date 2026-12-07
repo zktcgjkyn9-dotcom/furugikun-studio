@@ -23,18 +23,19 @@
     "色落ち",
     "擦れ"
   ],
-  "price_yen": 400,
+  "price_yen": 800,
   "status": "on_sale",
   "api_status": "on_sale",
-  "num_likes": 7,
+  "num_likes": 12,
   "num_comments": 0,
   "sale_type": "auction",
   "start_price_yen": 300,
-  "highest_bid_yen": 400,
-  "total_bids": 2,
+  "highest_bid_yen": 800,
+  "total_bids": 6,
   "auction_state": "STATE_ONGOING",
   "auction_end": "2026-12-08T20:10+09:00",
   "bgm": "auto",
   "description_raw": "他にも出品中です→#古着コム\n-------------------------------------------------\n\n【サイズ】\nW36L29\nウエスト:84cm\n股上:29cm\n股下:67.5cm\nワタリ:30cm\n裾幅:22cm\n\n特徴\n• 素材：デニム生地\n• 着こなし：アメカジ／デニムオンデニム／ストリート／古着スタイルにマッチ\n\n注意事項\n・中古・ヴィンテージ品です。神経質な方はご遠慮ください\n・経年による色落ちや擦れはヴィンテージの魅力としてご理解ください\n\n管理番号:986",
-  "fetched_at": "2026-12-07T03:43:15+09:00"
+  "fetched_at": "2026-12-07T23:59:11+09:00",
+  "manual_override": []
 }
