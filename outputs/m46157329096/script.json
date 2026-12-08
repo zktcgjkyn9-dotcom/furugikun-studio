@@ -1,6 +1,6 @@
 {
-  "pattern": "price",
-  "pattern_name": "価格訴求型",
+  "pattern": "detail",
+  "pattern_name": "ディテール型",
   "candidates": [
     "price",
     "question",
@@ -11,7 +11,7 @@
     "hype"
   ],
   "speaker": "白上虎太郎",
-  "total_sec": 26.34,
+  "total_sec": 24.07,
   "bgm": {
     "type": "auto",
     "bpm": 92,
@@ -21,25 +21,25 @@
     {
       "gesture": "hook",
       "kind": "hook",
-      "voice": "えっ、リーバイスが、300円スタート！？",
-      "caption": "リーバイスが\n300円スタート！？",
+      "voice": "このディテール、見て！",
+      "caption": "このディテール\n見て！",
       "expr": "驚き",
       "style": "わーい",
-      "speed": 1.05,
-      "intonation": 1.6,
-      "volume": 1.15,
+      "speed": 1.1,
+      "intonation": 1.25,
+      "volume": 1.0,
       "pause": 0.18,
       "telop": "big",
       "shot": "full",
       "sfx": "pop",
       "start": 0.35,
-      "end": 3.806
+      "end": 1.9393333333333334
     },
     {
-      "gesture": "point",
-      "kind": "point",
-      "voice": "黒のリーバイス、デニム地のジーンズ その他。",
-      "caption": "リーバイス\nデニム地のジーンズ その他",
+      "gesture": "detail",
+      "kind": "detail",
+      "voice": "まずは、リーバイスらしい、ウエストまわり。",
+      "caption": "リーバイスらしい\nウエストまわり",
       "expr": "通常",
       "style": "ふつう",
       "speed": 1.1,
@@ -47,27 +47,10 @@
       "volume": 1.0,
       "pause": 0.18,
       "telop": "sub",
-      "shot": "full2",
-      "sfx": "whoosh",
-      "start": 3.986,
-      "end": 7.4846666666666675
-    },
-    {
-      "gesture": "explain",
-      "kind": "explain",
-      "voice": "ワタリ35センチ、裾幅22.5センチの、ワイドシルエット。",
-      "caption": "ワタリ35cm・裾幅22.5cm\nワイドシルエット",
-      "expr": "通常",
-      "style": "ふつう",
-      "speed": 1.08,
-      "intonation": 1.1,
-      "volume": 1.0,
-      "pause": 0.18,
-      "telop": "sub",
-      "shot": "full3",
-      "sfx": null,
-      "start": 7.664666666666667,
-      "end": 12.891333333333334
+      "shot": "top",
+      "sfx": "shutter",
+      "start": 2.1193333333333335,
+      "end": 5.415333333333333
     },
     {
       "gesture": "detail",
@@ -83,14 +66,48 @@
       "telop": "sub",
       "shot": "knee",
       "sfx": "shutter",
-      "start": 13.071333333333333,
-      "end": 16.228666666666665
+      "start": 5.595333333333333,
+      "end": 8.752666666666666
+    },
+    {
+      "gesture": "detail",
+      "kind": "detail",
+      "voice": "裾の雰囲気も、いい感じ。",
+      "caption": "裾の雰囲気も\nいい感じ",
+      "expr": "通常",
+      "style": "ふつう",
+      "speed": 1.1,
+      "intonation": 1.25,
+      "volume": 1.0,
+      "pause": 0.18,
+      "telop": "sub",
+      "shot": "hem",
+      "sfx": "shutter",
+      "start": 8.932666666666666,
+      "end": 11.172666666666666
+    },
+    {
+      "gesture": "explain",
+      "kind": "explain",
+      "voice": "ワタリ35センチ、裾幅22.5センチの、ワイドシルエット。",
+      "caption": "ワタリ35cm・裾幅22.5cm\nワイドシルエット",
+      "expr": "通常",
+      "style": "ふつう",
+      "speed": 1.08,
+      "intonation": 1.1,
+      "volume": 1.0,
+      "pause": 0.18,
+      "telop": "sub",
+      "shot": "full",
+      "sfx": null,
+      "start": 11.352666666666666,
+      "end": 16.57933333333333
     },
     {
       "gesture": "price",
       "kind": "price",
-      "voice": "この価格から狙えるチャンス、見逃せない！",
-      "caption": "¥300から\n狙える！",
+      "voice": "これで、300円スタート！",
+      "caption": "¥300スタート！",
       "expr": "驚き",
       "style": "わーい",
       "speed": 1.0,
@@ -100,13 +117,13 @@
       "telop": "price",
       "shot": "full",
       "sfx": "drum",
-      "start": 16.678666666666665,
-      "end": 19.697333333333333
+      "start": 17.02933333333333,
+      "end": 19.247999999999998
     },
     {
       "gesture": "call",
       "kind": "call",
-      "voice": "リーバイスをお得に狙うなら、ふるぎコム！プロフのリンクからチェック！",
+      "voice": "気になったら、プロフのリンクからチェックしてね！",
       "caption": "プロフのリンクから\nチェック！",
       "expr": "笑顔",
       "style": "ふつう",
@@ -117,8 +134,8 @@
       "telop": "sub",
       "shot": "full",
       "sfx": null,
-      "start": 19.947333333333333,
-      "end": 24.726
+      "start": 19.497999999999998,
+      "end": 22.452666666666666
     },
     {
       "gesture": "bye",
@@ -134,8 +151,8 @@
       "telop": "sub",
       "shot": "full",
       "sfx": null,
-      "start": 24.926,
-      "end": 25.544666666666664
+      "start": 22.652666666666665,
+      "end": 23.27133333333333
     }
   ],
   "chips": {
