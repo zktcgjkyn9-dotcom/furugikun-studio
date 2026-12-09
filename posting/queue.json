@@ -5609,5 +5609,18 @@
     "status": "awaiting_approval",
     "attempts": 0,
     "error": null
+  },
+  {
+    "id": "20856f0e",
+    "item_id": "m43140039554",
+    "platform": "tiktok",
+    "variant_key": "2026-12-09T19:00:57",
+    "video": "outputs/m43140039554/furugikun_m43140039554.mp4",
+    "text": "えっ、カーハートが300円スタート！？\nカーハート デニム地のジーンズ その他（タン）\nワタリ30cm・裾幅23.5cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "価格訴求型",
+    "scheduled_at": "2026-12-11T04:00:57.472986+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
   }
 ]
