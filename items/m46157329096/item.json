@@ -1,7 +1,7 @@
 {
   "item_id": "m46157329096",
   "url": "https://jp.mercari.com/item/m46157329096",
-  "title": "Levi's リーバイス ブラックデニムパンツ 550 バギー 極太 古着 黒",
+  "title": "Levi's リーバイス ブラックデニムパンツ 550 バギー 極太",
   "brand": "Levi's",
   "brand_kana": "リーバイス",
   "model": "",
@@ -24,18 +24,18 @@
     "擦れ"
   ],
   "price_yen": 2900,
-  "status": "on_sale",
-  "api_status": "on_sale",
-  "num_likes": 23,
+  "status": "sold",
+  "api_status": "trading",
+  "num_likes": 17,
   "num_comments": 2,
   "sale_type": "auction",
   "start_price_yen": 300,
   "highest_bid_yen": 2900,
   "total_bids": 17,
-  "auction_state": "STATE_ONGOING",
-  "auction_end": "2026-12-08T20:04+09:00",
+  "auction_state": "STATE_END",
+  "auction_end": null,
   "bgm": "auto",
   "description_raw": "他にも出品中です→#古着コム\n-------------------------------------------------\n\n【サイズ】\nW42L30\nウエスト:98cm\n股上:32cm\n股下:68cm\nワタリ:35cm\n裾幅:22.5cm\n\n特徴\n• 素材：デニム生地\n• 着こなし：アメカジ／デニムオンデニム／ストリート／古着スタイルにマッチ\n\n注意事項\n・中古・ヴィンテージ品です。神経質な方はご遠慮ください\n・経年による色落ちや擦れはヴィンテージの魅力としてご理解ください\n\n管理番号:989",
-  "fetched_at": "2026-12-08T19:55:56+09:00",
+  "fetched_at": "2026-12-09T16:37:23+09:00",
   "manual_override": []
 }
