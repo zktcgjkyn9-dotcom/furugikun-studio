@@ -5866,5 +5866,70 @@
     "status": "awaiting_approval",
     "attempts": 0,
     "error": null
+  },
+  {
+    "id": "24a7c965",
+    "item_id": "m19087028309",
+    "platform": "tiktok",
+    "variant_key": "2026-12-10T17:41:31",
+    "video": "outputs/m19087028309/furugikun_m19087028309.mp4",
+    "text": "このディテール、見て！\nディッキーズ ダック地のペインターパンツ\nワタリ34cm・裾幅23cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Dickies #ディッキーズ #古着 #古着男子 #古着コーデ #ペインターパンツ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "ディテール型",
+    "scheduled_at": "2026-12-12T02:51:47.110395+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "ac173a80",
+    "item_id": "m26158138767",
+    "platform": "tiktok",
+    "variant_key": "2026-12-10T17:44:10",
+    "video": "outputs/m26158138767/furugikun_m26158138767.mp4",
+    "text": "えっ、ディッキーズが300円スタート！？\nディッキーズ ダック地のペインターパンツ\nワタリ30cm・裾幅21.5cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Dickies #ディッキーズ #古着 #古着男子 #古着コーデ #ペインターパンツ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "価格訴求型",
+    "scheduled_at": "2026-12-12T02:51:47.111606+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "bb4d973b",
+    "item_id": "m59714462542",
+    "platform": "tiktok",
+    "variant_key": "2026-12-10T17:46:30",
+    "video": "outputs/m59714462542/furugikun_m59714462542.mp4",
+    "text": "このディッキーズ、いくらから始まると思う？\nディッキーズ ダック地のペインターパンツ\nワタリ33cm・裾幅23cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Dickies #ディッキーズ #古着 #古着男子 #古着コーデ #ペインターパンツ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "問いかけ型",
+    "scheduled_at": "2026-12-12T02:51:47.116488+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "79d628df",
+    "item_id": "m64590929913",
+    "platform": "tiktok",
+    "variant_key": "2026-12-10T17:49:04",
+    "video": "outputs/m64590929913/furugikun_m64590929913.mp4",
+    "text": "ヴィンテージのディッキーズ！\nディッキーズ ダック地のペインターパンツ\nワタリ35cm・裾幅25cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Dickies #ディッキーズ #古着 #古着男子 #古着コーデ #ペインターパンツ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "希少性訴求型",
+    "scheduled_at": "2026-12-12T02:51:47.117702+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "49bb4ffb",
+    "item_id": "m77972357426",
+    "platform": "tiktok",
+    "variant_key": "2026-12-10T17:51:46",
+    "video": "outputs/m77972357426/furugikun_m77972357426.mp4",
+    "text": "えっ、ディッキーズが300円スタート！？\nディッキーズ デニム地のペインターパンツ\nワタリ35cm・裾幅24.5cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Dickies #ディッキーズ #古着 #古着男子 #古着コーデ #ペインターパンツ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "価格訴求型",
+    "scheduled_at": "2026-12-12T02:51:47.119670+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
   }
 ]

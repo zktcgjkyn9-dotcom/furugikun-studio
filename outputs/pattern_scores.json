@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-11T00:54:42+09:00",
+  "updated": "2026-12-11T02:51:47+09:00",
   "by_pattern": {
     "rare": {
       "name": "希少性訴求型",
-      "videos": 24,
+      "videos": 25,
       "posted": 0,
       "sold": 16,
       "like_gain": 208,
-      "bids": 370
+      "bids": 371
     },
     "price": {
       "name": "価格訴求型",
-      "videos": 54,
+      "videos": 56,
       "posted": 0,
       "sold": 38,
       "like_gain": 372,
-      "bids": 723
+      "bids": 727
     },
     "question": {
       "name": "問いかけ型",
-      "videos": 50,
+      "videos": 51,
       "posted": 0,
       "sold": 43,
       "like_gain": 403,
-      "bids": 738
+      "bids": 740
     },
     "detail": {
       "name": "ディテール型",
-      "videos": 14,
+      "videos": 15,
       "posted": 0,
       "sold": 10,
       "like_gain": 81,
-      "bids": 146
+      "bids": 149
     },
     "comedy": {
       "name": "コメディ型",
