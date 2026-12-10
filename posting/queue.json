@@ -5931,5 +5931,18 @@
     "status": "awaiting_approval",
     "attempts": 0,
     "error": null
+  },
+  {
+    "id": "1bb37635",
+    "item_id": "m93978527066",
+    "platform": "tiktok",
+    "variant_key": "2026-12-10T19:16:40",
+    "video": "outputs/m93978527066/furugikun_m93978527066.mp4",
+    "text": "このディッキーズ、いくらから始まると思う？\nディッキーズ デニム地のジーンズ その他\nワタリ33cm・裾幅23cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Dickies #ディッキーズ #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "問いかけ型",
+    "scheduled_at": "2026-12-12T04:16:41.264082+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
   }
 ]
