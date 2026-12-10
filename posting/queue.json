@@ -5478,7 +5478,7 @@
     "text": "えっ、カーハートが300円スタート！？\nカーハート デニム地のジーンズ その他（タン）\nワタリ30cm・裾幅22cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
     "pattern": "価格訴求型",
     "scheduled_at": "2026-12-11T02:50:40.959503+09:00",
-    "status": "awaiting_approval",
+    "status": "superseded",
     "attempts": 0,
     "error": null
   },
@@ -5554,7 +5554,7 @@
     "text": "ヴィンテージのカーハート！\nカーハート デニム地のジーンズ その他（タン）\nワタリ28cm・裾幅20cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
     "pattern": "希少性訴求型",
     "scheduled_at": "2026-12-11T02:50:40.963952+09:00",
-    "status": "awaiting_approval",
+    "status": "superseded",
     "attempts": 0,
     "error": null
   },
@@ -5593,7 +5593,7 @@
     "text": "オークション、12月11日の20時30分まで！\nディッキーズ デニム地のジーンズ その他\nワタリ36cm・裾幅25cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Dickies #ディッキーズ #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
     "pattern": "オークション訴求型",
     "scheduled_at": "2026-12-11T02:50:40.965563+09:00",
-    "status": "awaiting_approval",
+    "status": "superseded",
     "attempts": 0,
     "error": null
   },
@@ -5684,6 +5684,45 @@
     "text": "このカーハート、いくらから始まると思う？\nカーハート デニム地のジーンズ その他（タン）\nワタリ33cm・裾幅22cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
     "pattern": "問いかけ型",
     "scheduled_at": "2026-12-11T19:16:56.914725+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "48fdde87",
+    "item_id": "m28555324899",
+    "platform": "tiktok",
+    "variant_key": "2026-12-10T11:46:50",
+    "video": "outputs/m28555324899/furugikun_m28555324899.mp4",
+    "text": "えっ、カーハートが300円スタート！？\nカーハート デニム地のジーンズ その他（タン）\nワタリ30cm・裾幅22cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "価格訴求型",
+    "scheduled_at": "2026-12-11T20:52:45.649190+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "72592c76",
+    "item_id": "m71265402217",
+    "platform": "tiktok",
+    "variant_key": "2026-12-10T11:49:56",
+    "video": "outputs/m71265402217/furugikun_m71265402217.mp4",
+    "text": "ヴィンテージのカーハート！\nカーハート デニム地のジーンズ その他（タン）\nワタリ28cm・裾幅20cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "希少性訴求型",
+    "scheduled_at": "2026-12-11T20:52:45.658181+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "fd51a4e1",
+    "item_id": "m86575812300",
+    "platform": "tiktok",
+    "variant_key": "2026-12-10T11:52:45",
+    "video": "outputs/m86575812300/furugikun_m86575812300.mp4",
+    "text": "このディッキーズ、いくらから始まると思う？\nディッキーズ デニム地のジーンズ その他\nワタリ36cm・裾幅25cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Dickies #ディッキーズ #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "問いかけ型",
+    "scheduled_at": "2026-12-11T20:52:45.660738+09:00",
     "status": "awaiting_approval",
     "attempts": 0,
     "error": null
