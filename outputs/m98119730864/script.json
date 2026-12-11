@@ -1,6 +1,6 @@
 {
-  "pattern": "price",
-  "pattern_name": "価格訴求型",
+  "pattern": "auction",
+  "pattern_name": "オークション訴求型",
   "candidates": [
     "price",
     "question",
@@ -11,7 +11,7 @@
     "hype"
   ],
   "speaker": "白上虎太郎",
-  "total_sec": 25.52,
+  "total_sec": 18.47,
   "bgm": {
     "type": "auto",
     "bpm": 88,
@@ -21,19 +21,19 @@
     {
       "gesture": "hook",
       "kind": "hook",
-      "voice": "えっ、ディッキーズが、300円スタート！？",
-      "caption": "ディッキーズが\n300円スタート！？",
+      "voice": "オークション、12月11日の20時14分まで！",
+      "caption": "オークション\n12月11日の20時14分まで！",
       "expr": "驚き",
       "style": "わーい",
-      "speed": 1.05,
-      "intonation": 1.6,
-      "volume": 1.15,
+      "speed": 1.1,
+      "intonation": 1.25,
+      "volume": 1.0,
       "pause": 0.18,
       "telop": "big",
       "shot": "full",
       "sfx": "pop",
       "start": 0.35,
-      "end": 3.774
+      "end": 4.232666666666667
     },
     {
       "gesture": "point",
@@ -49,29 +49,12 @@
       "telop": "sub",
       "shot": "full2",
       "sfx": "whoosh",
-      "start": 3.954,
-      "end": 6.823333333333334
+      "start": 4.4126666666666665,
+      "end": 7.282
     },
     {
-      "gesture": "explain",
-      "kind": "explain",
-      "voice": "ワタリ29センチ、裾幅21.5センチの、すっきりシルエット。",
-      "caption": "ワタリ29cm・裾幅21.5cm\nすっきりシルエット",
-      "expr": "通常",
-      "style": "ふつう",
-      "speed": 1.08,
-      "intonation": 1.1,
-      "volume": 1.0,
-      "pause": 0.18,
-      "telop": "sub",
-      "shot": "full3",
-      "sfx": null,
-      "start": 7.003333333333334,
-      "end": 12.304666666666666
-    },
-    {
-      "gesture": "detail",
-      "kind": "detail",
+      "gesture": "push",
+      "kind": "push",
       "voice": "一押しは、ダックの、いい色落ち！",
       "caption": "一押しは\nダックの色落ち！",
       "expr": "自信のある表情",
@@ -82,15 +65,15 @@
       "pause": 0.18,
       "telop": "sub",
       "shot": "knee",
-      "sfx": "shutter",
-      "start": 12.484666666666666,
-      "end": 15.471333333333332
+      "sfx": "ding",
+      "start": 7.462,
+      "end": 10.448666666666666
     },
     {
       "gesture": "price",
       "kind": "price",
-      "voice": "この価格から狙えるチャンス、見逃せない！",
-      "caption": "¥300から\n狙える！",
+      "voice": "300円スタートで、参加できる！",
+      "caption": "¥300スタート\n参加できる！",
       "expr": "驚き",
       "style": "わーい",
       "speed": 1.0,
@@ -100,13 +83,13 @@
       "telop": "price",
       "shot": "full",
       "sfx": "drum",
-      "start": 15.921333333333331,
-      "end": 18.939999999999998
+      "start": 10.898666666666665,
+      "end": 13.575999999999999
     },
     {
       "gesture": "call",
       "kind": "call",
-      "voice": "ディッキーズをお得に狙うなら、ふるぎコム！プロフのリンクからチェック！",
+      "voice": "終わる前に、プロフのリンクからチェックしてね！",
       "caption": "プロフのリンクから\nチェック！",
       "expr": "笑顔",
       "style": "ふつう",
@@ -117,8 +100,8 @@
       "telop": "sub",
       "shot": "full",
       "sfx": null,
-      "start": 19.189999999999998,
-      "end": 23.904666666666664
+      "start": 13.825999999999999,
+      "end": 16.85533333333333
     },
     {
       "gesture": "bye",
@@ -134,8 +117,8 @@
       "telop": "sub",
       "shot": "full",
       "sfx": null,
-      "start": 24.104666666666663,
-      "end": 24.72333333333333
+      "start": 17.05533333333333,
+      "end": 17.673999999999996
     }
   ],
   "chips": {
