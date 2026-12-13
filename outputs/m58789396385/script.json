@@ -1,6 +1,6 @@
 {
-  "pattern": "auction",
-  "pattern_name": "オークション訴求型",
+  "pattern": "price",
+  "pattern_name": "価格訴求型",
   "candidates": [
     "price",
     "question",
@@ -11,7 +11,7 @@
     "hype"
   ],
   "speaker": "白上虎太郎",
-  "total_sec": 19.06,
+  "total_sec": 25.99,
   "bgm": {
     "type": "auto",
     "bpm": 84,
@@ -21,19 +21,19 @@
     {
       "gesture": "hook",
       "kind": "hook",
-      "voice": "オークション、12月13日の20時12分まで！",
-      "caption": "オークション\n12月13日の20時12分まで！",
+      "voice": "えっ、カーハートが、300円スタート！？",
+      "caption": "カーハートが\n300円スタート！？",
       "expr": "驚き",
       "style": "わーい",
-      "speed": 1.1,
-      "intonation": 1.25,
-      "volume": 1.0,
+      "speed": 1.05,
+      "intonation": 1.6,
+      "volume": 1.15,
       "pause": 0.18,
       "telop": "big",
       "shot": "full",
       "sfx": "pop",
       "start": 0.35,
-      "end": 4.136666666666667
+      "end": 3.816666666666667
     },
     {
       "gesture": "point",
@@ -49,12 +49,29 @@
       "telop": "sub",
       "shot": "full2",
       "sfx": "whoosh",
-      "start": 4.316666666666666,
-      "end": 7.740666666666666
+      "start": 3.996666666666667,
+      "end": 7.420666666666667
     },
     {
-      "gesture": "push",
-      "kind": "push",
+      "gesture": "explain",
+      "kind": "explain",
+      "voice": "ワタリ33センチ、裾幅23センチの、ワイドシルエット。",
+      "caption": "ワタリ33cm・裾幅23cm\nワイドシルエット",
+      "expr": "通常",
+      "style": "ふつう",
+      "speed": 1.08,
+      "intonation": 1.1,
+      "volume": 1.0,
+      "pause": 0.18,
+      "telop": "sub",
+      "shot": "full3",
+      "sfx": null,
+      "start": 7.600666666666667,
+      "end": 12.624666666666666
+    },
+    {
+      "gesture": "detail",
+      "kind": "detail",
       "voice": "一押しは、タンデニムの、いい色落ち！",
       "caption": "一押しは\nタンデニムの色落ち！",
       "expr": "自信のある表情",
@@ -65,15 +82,15 @@
       "pause": 0.18,
       "telop": "sub",
       "shot": "knee",
-      "sfx": "ding",
-      "start": 7.920666666666666,
-      "end": 11.035333333333332
+      "sfx": "shutter",
+      "start": 12.804666666666666,
+      "end": 15.919333333333332
     },
     {
       "gesture": "price",
       "kind": "price",
-      "voice": "300円スタートで、参加できる！",
-      "caption": "¥300スタート\n参加できる！",
+      "voice": "この価格から狙えるチャンス、見逃せない！",
+      "caption": "¥300から\n狙える！",
       "expr": "驚き",
       "style": "わーい",
       "speed": 1.0,
@@ -83,13 +100,13 @@
       "telop": "price",
       "shot": "full",
       "sfx": "drum",
-      "start": 11.485333333333331,
-      "end": 14.162666666666665
+      "start": 16.369333333333334,
+      "end": 19.388
     },
     {
       "gesture": "call",
       "kind": "call",
-      "voice": "終わる前に、プロフのリンクからチェックしてね！",
+      "voice": "カーハートをお得に狙うなら、ふるぎコム！プロフのリンクからチェック！",
       "caption": "プロフのリンクから\nチェック！",
       "expr": "笑顔",
       "style": "ふつう",
@@ -100,8 +117,8 @@
       "telop": "sub",
       "shot": "full",
       "sfx": null,
-      "start": 14.412666666666665,
-      "end": 17.441999999999997
+      "start": 19.638,
+      "end": 24.374000000000002
     },
     {
       "gesture": "bye",
@@ -117,8 +134,8 @@
       "telop": "sub",
       "shot": "full",
       "sfx": null,
-      "start": 17.641999999999996,
-      "end": 18.260666666666662
+      "start": 24.574,
+      "end": 25.192666666666668
     }
   ],
   "chips": {
