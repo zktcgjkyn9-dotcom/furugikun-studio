@@ -6787,5 +6787,70 @@
     "status": "awaiting_approval",
     "attempts": 0,
     "error": null
+  },
+  {
+    "id": "a812386e",
+    "item_id": "m13008461275",
+    "platform": "tiktok",
+    "variant_key": "2026-12-16T13:22:07",
+    "video": "outputs/m13008461275/furugikun_m13008461275.mp4",
+    "text": "このディテール、見て！\nカーハート ペインターパンツ（ネイビー）\nワタリ33cm・裾幅23cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #ペインターパンツ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "ディテール型",
+    "scheduled_at": "2026-12-17T22:32:14.711974+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "0e5fed10",
+    "item_id": "m58955024926",
+    "platform": "tiktok",
+    "variant_key": "2026-12-16T13:24:43",
+    "video": "outputs/m58955024926/furugikun_m58955024926.mp4",
+    "text": "えっ、カーハートが300円スタート！？\nカーハート ペインターパンツ（ネイビー）\nワタリ31cm・裾幅23cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #ペインターパンツ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "価格訴求型",
+    "scheduled_at": "2026-12-17T22:32:14.719347+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "c02f49fa",
+    "item_id": "m76341901448",
+    "platform": "tiktok",
+    "variant_key": "2026-12-16T13:26:59",
+    "video": "outputs/m76341901448/furugikun_m76341901448.mp4",
+    "text": "このカーハート、いくらから始まると思う？\nカーハート ペインターパンツ\nワタリ31cm・裾幅22cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #ペインターパンツ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "問いかけ型",
+    "scheduled_at": "2026-12-17T22:32:14.722421+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "c6126dab",
+    "item_id": "m94876400180",
+    "platform": "tiktok",
+    "variant_key": "2026-12-16T13:29:28",
+    "video": "outputs/m94876400180/furugikun_m94876400180.mp4",
+    "text": "このディテール、見て！\nカーハート キャンバス地のペインターパンツ\nワタリ31cm・裾幅20cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #ペインターパンツ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "ディテール型",
+    "scheduled_at": "2026-12-17T22:32:14.725902+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "10349ddf",
+    "item_id": "m95421063264",
+    "platform": "tiktok",
+    "variant_key": "2026-12-16T13:32:14",
+    "video": "outputs/m95421063264/furugikun_m95421063264.mp4",
+    "text": "えっ、ディッキーズが300円スタート！？\nディッキーズ ダック地のペインターパンツ（モス）\nワタリ30cm・裾幅21cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Dickies #ディッキーズ #古着 #古着男子 #古着コーデ #ペインターパンツ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "価格訴求型",
+    "scheduled_at": "2026-12-17T22:32:14.726411+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
   }
 ]

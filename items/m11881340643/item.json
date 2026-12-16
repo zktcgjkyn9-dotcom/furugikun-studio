@@ -1,7 +1,7 @@
 {
   "item_id": "m11881340643",
   "url": "https://jp.mercari.com/item/m11881340643",
-  "title": "Dickies ディッキーズ ダック ペインターパンツ ワークパンツ 42×30",
+  "title": "Dickies ディッキーズ ダック ペインターパンツ ワークパンツ",
   "brand": "Dickies",
   "brand_kana": "ディッキーズ",
   "model": "",
@@ -23,18 +23,19 @@
     "色落ち",
     "擦れ"
   ],
-  "price_yen": 500,
-  "status": "on_sale",
-  "api_status": "on_sale",
-  "num_likes": 4,
+  "price_yen": 800,
+  "status": "sold",
+  "api_status": "trading",
+  "num_likes": 11,
   "num_comments": 0,
   "sale_type": "auction",
   "start_price_yen": 300,
-  "highest_bid_yen": 500,
-  "total_bids": 3,
-  "auction_state": "STATE_ONGOING",
-  "auction_end": "2026-12-15T20:36+09:00",
+  "highest_bid_yen": 800,
+  "total_bids": 6,
+  "auction_state": "STATE_END",
+  "auction_end": null,
   "bgm": "auto",
   "description_raw": "他にも出品中です → #古着コム\n-------------------------------------------------\nDickies ペインターデニムパンツ / ワークパンツ / 長ズボン/ボトムス/ダック\n\n【サイズ】\n42×30\nウエスト:104cm\n股上:32cm\n股下:73cm\nワタリ:33cm\n裾幅:25cm\n\n特徴\n• ブランド：Dickies（ディッキーズ） ワークウェアで有名な定番ブランド。\n• デザイン：ペインターパンツ特有のハンマーループやツールポケット付き。ワークテイストの雰囲気が魅力。\n• 素材：しっかりとしたダック生地で耐久性があり、長く着用できます。\n• 着こなし：ストリート、アメカジ、ワークスタイル、古着コーデにおすすめ。\n・状態:写真をご確認ください。\n\n注意事項\n・中古・古着商品です。神経質な方は購入をご遠慮ください。\n・経年による色落ちや擦れ等は古着の魅力としてご理解ください。\n\n管理番号:55",
-  "fetched_at": "2026-12-14T15:09:37+09:00"
+  "fetched_at": "2026-12-16T22:18:37+09:00",
+  "manual_override": []
 }
