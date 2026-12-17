@@ -1,22 +1,6 @@
 {
-  "updated": "2026-12-17T21:28:26+09:00",
+  "updated": "2026-12-18T04:05:40+09:00",
   "by_pattern": {
-    "price": {
-      "name": "価格訴求型",
-      "videos": 71,
-      "posted": 0,
-      "sold": 53,
-      "like_gain": 458,
-      "bids": 985
-    },
-    "question": {
-      "name": "問いかけ型",
-      "videos": 67,
-      "posted": 0,
-      "sold": 58,
-      "like_gain": 492,
-      "bids": 1023
-    },
     "rare": {
       "name": "希少性訴求型",
       "videos": 29,
@@ -24,6 +8,22 @@
       "sold": 23,
       "like_gain": 218,
       "bids": 476
+    },
+    "price": {
+      "name": "価格訴求型",
+      "videos": 71,
+      "posted": 0,
+      "sold": 53,
+      "like_gain": 467,
+      "bids": 995
+    },
+    "question": {
+      "name": "問いかけ型",
+      "videos": 67,
+      "posted": 0,
+      "sold": 58,
+      "like_gain": 515,
+      "bids": 1033
     },
     "detail": {
       "name": "ディテール型",
@@ -46,16 +46,8 @@
       "videos": 20,
       "posted": 0,
       "sold": 17,
-      "like_gain": 84,
-      "bids": 281
-    },
-    "intro": {
-      "name": "商品紹介型",
-      "videos": 1,
-      "posted": 0,
-      "sold": 0,
-      "like_gain": 0,
-      "bids": 0
+      "like_gain": 91,
+      "bids": 289
     },
     "hype": {
       "name": "テンション型",
@@ -64,6 +56,14 @@
       "sold": 1,
       "like_gain": 28,
       "bids": 43
+    },
+    "intro": {
+      "name": "商品紹介型",
+      "videos": 1,
+      "posted": 0,
+      "sold": 0,
+      "like_gain": 0,
+      "bids": 0
     }
   },
   "weights": {}
