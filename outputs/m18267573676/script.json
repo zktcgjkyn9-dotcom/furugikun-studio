@@ -1,6 +1,6 @@
 {
-  "pattern": "rare",
-  "pattern_name": "希少性訴求型",
+  "pattern": "price",
+  "pattern_name": "価格訴求型",
   "candidates": [
     "price",
     "rare",
@@ -12,7 +12,7 @@
     "hype"
   ],
   "speaker": "白上虎太郎",
-  "total_sec": 24.3,
+  "total_sec": 26.31,
   "bgm": {
     "type": "auto",
     "bpm": 84,
@@ -22,25 +22,25 @@
     {
       "gesture": "hook",
       "kind": "hook",
-      "voice": "ヴィンテージの、ディッキーズ！",
-      "caption": "ヴィンテージの\nディッキーズ！",
+      "voice": "えっ、ディッキーズが、300円スタート！？",
+      "caption": "ディッキーズが\n300円スタート！？",
       "expr": "驚き",
       "style": "わーい",
-      "speed": 1.1,
-      "intonation": 1.55,
-      "volume": 1.0,
+      "speed": 1.05,
+      "intonation": 1.6,
+      "volume": 1.15,
       "pause": 0.18,
       "telop": "big",
       "shot": "full",
       "sfx": "pop",
       "start": 0.35,
-      "end": 2.248666666666667
+      "end": 3.774
     },
     {
-      "gesture": "hold",
-      "kind": "hold",
-      "voice": "ダック地のペインターパンツ。古着ならではの一本。",
-      "caption": "ダック地のペインターパンツ\n古着ならではの一本",
+      "gesture": "point",
+      "kind": "point",
+      "voice": "グリーンのディッキーズ、ダック地のペインターパンツ。",
+      "caption": "ディッキーズ\nダック地のペインターパンツ",
       "expr": "通常",
       "style": "ふつう",
       "speed": 1.1,
@@ -50,25 +50,8 @@
       "telop": "sub",
       "shot": "full2",
       "sfx": "whoosh",
-      "start": 2.428666666666667,
-      "end": 5.906000000000001
-    },
-    {
-      "gesture": "detail",
-      "kind": "detail",
-      "voice": "タグまわりも、チェックしてみて。",
-      "caption": "タグまわりも\nチェック",
-      "expr": "通常",
-      "style": "ふつう",
-      "speed": 1.1,
-      "intonation": 1.25,
-      "volume": 1.0,
-      "pause": 0.18,
-      "telop": "sub",
-      "shot": "top",
-      "sfx": "shutter",
-      "start": 6.086,
-      "end": 8.251333333333333
+      "start": 3.954,
+      "end": 7.271333333333334
     },
     {
       "gesture": "explain",
@@ -84,14 +67,31 @@
       "telop": "sub",
       "shot": "full3",
       "sfx": null,
-      "start": 8.431333333333333,
-      "end": 13.732666666666667
+      "start": 7.451333333333333,
+      "end": 12.752666666666666
+    },
+    {
+      "gesture": "detail",
+      "kind": "detail",
+      "voice": "一押しは、グリーンダックの、いい色落ち！",
+      "caption": "一押しは\nグリーンダックの色落ち！",
+      "expr": "自信のある表情",
+      "style": "ふつう",
+      "speed": 1.1,
+      "intonation": 1.35,
+      "volume": 1.0,
+      "pause": 0.18,
+      "telop": "sub",
+      "shot": "knee",
+      "sfx": "shutter",
+      "start": 12.932666666666666,
+      "end": 16.260666666666665
     },
     {
       "gesture": "price",
       "kind": "price",
-      "voice": "なんと、300円スタート！",
-      "caption": "¥300スタート！",
+      "voice": "この価格から狙えるチャンス、見逃せない！",
+      "caption": "¥300から\n狙える！",
       "expr": "驚き",
       "style": "わーい",
       "speed": 1.0,
@@ -101,30 +101,13 @@
       "telop": "price",
       "shot": "full",
       "sfx": "drum",
-      "start": 14.182666666666666,
-      "end": 16.390666666666668
+      "start": 16.710666666666665,
+      "end": 19.729333333333333
     },
     {
       "gesture": "call",
       "kind": "call",
-      "voice": "細かい状態は、写真でチェックしてね！",
-      "caption": "細かい状態は\n写真でチェック！",
-      "expr": "笑顔",
-      "style": "ふつう",
-      "speed": 1.1,
-      "intonation": 1.25,
-      "volume": 1.0,
-      "pause": 0.25,
-      "telop": "sub",
-      "shot": "full",
-      "sfx": null,
-      "start": 16.640666666666668,
-      "end": 19.478
-    },
-    {
-      "gesture": "call",
-      "kind": "call",
-      "voice": "気になったら、プロフのリンクからチェックしてね！",
+      "voice": "ディッキーズをお得に狙うなら、ふるぎコム！プロフのリンクからチェック！",
       "caption": "プロフのリンクから\nチェック！",
       "expr": "笑顔",
       "style": "ふつう",
@@ -135,8 +118,8 @@
       "telop": "sub",
       "shot": "full",
       "sfx": null,
-      "start": 19.728,
-      "end": 22.68266666666667
+      "start": 19.979333333333333,
+      "end": 24.694
     },
     {
       "gesture": "bye",
@@ -152,8 +135,8 @@
       "telop": "sub",
       "shot": "full",
       "sfx": null,
-      "start": 22.88266666666667,
-      "end": 23.501333333333335
+      "start": 24.894,
+      "end": 25.512666666666664
     }
   ],
   "chips": {
