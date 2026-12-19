@@ -7854,5 +7854,70 @@
     "status": "awaiting_approval",
     "attempts": 0,
     "error": null
+  },
+  {
+    "id": "4aecb0b0",
+    "item_id": "m40076206484",
+    "platform": "tiktok",
+    "variant_key": "2026-12-19T22:51:52",
+    "video": "outputs/m40076206484/furugikun_m40076206484.mp4",
+    "text": "これ、アツい！\nカーハート ダック地のダブルニーカーゴパンツ（黒）\nワタリ28cm・裾幅20.5cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #ダブルニーカーゴパンツ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "テンション型",
+    "scheduled_at": "2026-12-21T07:58:13.391758+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "473a2244",
+    "item_id": "m42012330677",
+    "platform": "tiktok",
+    "variant_key": "2026-12-19T22:53:22",
+    "video": "outputs/m42012330677/furugikun_m42012330677.mp4",
+    "text": "このカーハート、いくらから始まると思う？\nカーハート ツイル地のペインターパンツ\nワタリ29cm・裾幅22cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #ペインターパンツ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "問いかけ型",
+    "scheduled_at": "2026-12-21T07:58:13.392161+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "cc51e0f0",
+    "item_id": "m79655788679",
+    "platform": "tiktok",
+    "variant_key": "2026-12-19T22:55:07",
+    "video": "outputs/m79655788679/furugikun_m79655788679.mp4",
+    "text": "えっ、カーハートが300円スタート！？\nカーハート ツイル地のペインターパンツ\nワタリ32cm・裾幅25cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #ペインターパンツ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "価格訴求型",
+    "scheduled_at": "2026-12-21T07:58:13.397188+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "802cdbd5",
+    "item_id": "m80002707412",
+    "platform": "tiktok",
+    "variant_key": "2026-12-19T22:56:27",
+    "video": "outputs/m80002707412/furugikun_m80002707412.mp4",
+    "text": "ちょ、ちょっと待って…\nカーハート カーゴパンツ（ネイビー）\nワタリ32cm・裾幅23.5cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #カーゴパンツ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "コメディ型",
+    "scheduled_at": "2026-12-21T07:58:13.397493+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "f5da97e8",
+    "item_id": "m81388778185",
+    "platform": "tiktok",
+    "variant_key": "2026-12-19T22:58:13",
+    "video": "outputs/m81388778185/furugikun_m81388778185.mp4",
+    "text": "USA製のカーハート！\nカーハート キャンバス地のカーゴパンツ\nワタリ32cm・裾幅24cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #カーゴパンツ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "希少性訴求型",
+    "scheduled_at": "2026-12-21T07:58:13.397846+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
   }
 ]
