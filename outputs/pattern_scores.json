@@ -1,29 +1,37 @@
 {
-  "updated": "2026-12-19T23:06:34+09:00",
+  "updated": "2026-12-20T03:37:50+09:00",
   "by_pattern": {
     "price": {
       "name": "価格訴求型",
-      "videos": 77,
+      "videos": 79,
       "posted": 0,
-      "sold": 58,
-      "like_gain": 536,
-      "bids": 1098
+      "sold": 59,
+      "like_gain": 557,
+      "bids": 1119
     },
     "question": {
       "name": "問いかけ型",
-      "videos": 74,
+      "videos": 76,
       "posted": 0,
-      "sold": 63,
-      "like_gain": 591,
-      "bids": 1160
+      "sold": 64,
+      "like_gain": 606,
+      "bids": 1193
     },
     "comedy": {
       "name": "コメディ型",
-      "videos": 9,
+      "videos": 8,
       "posted": 0,
       "sold": 7,
       "like_gain": 44,
-      "bids": 100
+      "bids": 97
+    },
+    "auction": {
+      "name": "オークション訴求型",
+      "videos": 24,
+      "posted": 0,
+      "sold": 19,
+      "like_gain": 120,
+      "bids": 309
     },
     "detail": {
       "name": "ディテール型",
@@ -33,21 +41,13 @@
       "like_gain": 126,
       "bids": 320
     },
-    "auction": {
-      "name": "オークション訴求型",
-      "videos": 22,
-      "posted": 0,
-      "sold": 19,
-      "like_gain": 120,
-      "bids": 304
-    },
     "rare": {
       "name": "希少性訴求型",
       "videos": 30,
       "posted": 0,
       "sold": 23,
-      "like_gain": 234,
-      "bids": 493
+      "like_gain": 253,
+      "bids": 498
     },
     "intro": {
       "name": "商品紹介型",

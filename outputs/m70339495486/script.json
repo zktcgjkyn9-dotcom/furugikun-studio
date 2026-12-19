@@ -1,6 +1,6 @@
 {
-  "pattern": "comedy",
-  "pattern_name": "コメディ型",
+  "pattern": "price",
+  "pattern_name": "価格訴求型",
   "candidates": [
     "price",
     "question",
@@ -11,7 +11,7 @@
     "hype"
   ],
   "speaker": "白上虎太郎",
-  "total_sec": 19.08,
+  "total_sec": 25.16,
   "bgm": {
     "type": "auto",
     "bpm": 88,
@@ -19,44 +19,27 @@
   },
   "scenes": [
     {
-      "gesture": "doubletake",
-      "kind": "doubletake",
-      "voice": "ちょ、ちょっと待って…",
-      "caption": "ちょ、ちょっと待って…",
-      "expr": "困り顔",
-      "style": "びくびく",
-      "speed": 0.95,
-      "intonation": 1.3,
-      "volume": 1.0,
-      "pause": 0.18,
-      "telop": "big",
-      "shot": "full",
-      "sfx": "boing",
-      "start": 0.35,
-      "end": 2.163333333333333
-    },
-    {
       "gesture": "hook",
       "kind": "hook",
-      "voice": "このディッキーズ、300円スタートって、ほんと！？",
+      "voice": "えっ、ディッキーズが、300円スタート！？",
       "caption": "ディッキーズが\n300円スタート！？",
       "expr": "驚き",
       "style": "わーい",
-      "speed": 1.1,
-      "intonation": 1.65,
-      "volume": 1.2,
+      "speed": 1.05,
+      "intonation": 1.6,
+      "volume": 1.15,
       "pause": 0.18,
       "telop": "big",
       "shot": "full",
       "sfx": "pop",
-      "start": 2.3433333333333333,
-      "end": 6.0873333333333335
+      "start": 0.35,
+      "end": 3.774
     },
     {
       "gesture": "point",
       "kind": "point",
-      "voice": "ダック地のペインターパンツだよ？",
-      "caption": "ダック地のペインターパンツだよ？",
+      "voice": "ディッキーズの、ダック地のペインターパンツ。",
+      "caption": "ディッキーズ\nダック地のペインターパンツ",
       "expr": "通常",
       "style": "ふつう",
       "speed": 1.1,
@@ -66,12 +49,29 @@
       "telop": "sub",
       "shot": "full2",
       "sfx": "whoosh",
-      "start": 6.267333333333333,
-      "end": 8.326
+      "start": 3.954,
+      "end": 6.823333333333334
     },
     {
-      "gesture": "push",
-      "kind": "push",
+      "gesture": "explain",
+      "kind": "explain",
+      "voice": "ワタリ29センチ、裾幅22センチの、すっきりシルエット。",
+      "caption": "ワタリ29cm・裾幅22cm\nすっきりシルエット",
+      "expr": "通常",
+      "style": "ふつう",
+      "speed": 1.08,
+      "intonation": 1.1,
+      "volume": 1.0,
+      "pause": 0.18,
+      "telop": "sub",
+      "shot": "full3",
+      "sfx": null,
+      "start": 7.003333333333334,
+      "end": 11.942
+    },
+    {
+      "gesture": "detail",
+      "kind": "detail",
       "voice": "一押しは、ダックの、いい色落ち！",
       "caption": "一押しは\nダックの色落ち！",
       "expr": "自信のある表情",
@@ -82,31 +82,31 @@
       "pause": 0.18,
       "telop": "sub",
       "shot": "knee",
-      "sfx": "ding",
-      "start": 8.506,
-      "end": 11.492666666666667
+      "sfx": "shutter",
+      "start": 12.122,
+      "end": 15.108666666666666
     },
     {
-      "gesture": "call",
-      "kind": "call",
-      "voice": "古着くん、思わず二度見しちゃった！",
-      "caption": "思わず二度見！",
-      "expr": "笑顔",
+      "gesture": "price",
+      "kind": "price",
+      "voice": "この価格から狙えるチャンス、見逃せない！",
+      "caption": "¥300から\n狙える！",
+      "expr": "驚き",
       "style": "わーい",
-      "speed": 1.1,
-      "intonation": 1.25,
-      "volume": 1.0,
-      "pause": 0.18,
-      "telop": "sub",
+      "speed": 1.0,
+      "intonation": 1.55,
+      "volume": 1.15,
+      "pause": 0.45,
+      "telop": "price",
       "shot": "full",
-      "sfx": "boing",
-      "start": 11.672666666666666,
-      "end": 14.254
+      "sfx": "drum",
+      "start": 15.558666666666666,
+      "end": 18.577333333333332
     },
     {
       "gesture": "call",
       "kind": "call",
-      "voice": "気になったら、プロフのリンクからチェックしてね！",
+      "voice": "ディッキーズをお得に狙うなら、ふるぎコム！プロフのリンクからチェック！",
       "caption": "プロフのリンクから\nチェック！",
       "expr": "笑顔",
       "style": "ふつう",
@@ -117,8 +117,8 @@
       "telop": "sub",
       "shot": "full",
       "sfx": null,
-      "start": 14.504,
-      "end": 17.458666666666666
+      "start": 18.827333333333332,
+      "end": 23.541999999999998
     },
     {
       "gesture": "bye",
@@ -134,8 +134,8 @@
       "telop": "sub",
       "shot": "full",
       "sfx": null,
-      "start": 17.658666666666665,
-      "end": 18.27733333333333
+      "start": 23.741999999999997,
+      "end": 24.360666666666663
     }
   ],
   "chips": {
