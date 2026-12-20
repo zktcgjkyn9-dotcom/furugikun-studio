@@ -7672,7 +7672,7 @@
     "text": "このカーハート、いくらから始まると思う？\nカーハート ダック地のダブルニーカーゴパンツ（黒）\nワタリ33cm・裾幅23cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #ダブルニーカーゴパンツ\n音声：VOICEVOX:白上虎太郎",
     "pattern": "問いかけ型",
     "scheduled_at": "2026-12-20T23:06:34.529571+09:00",
-    "status": "awaiting_approval",
+    "status": "superseded",
     "attempts": 0,
     "error": null
   },
@@ -7685,7 +7685,7 @@
     "text": "オークション、12月20日の20時09分まで！\nディッキーズ ダック地のペインターパンツ（ブラウン）\nワタリ31cm・裾幅22.5cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Dickies #ディッキーズ #古着 #古着男子 #古着コーデ #ペインターパンツ\n音声：VOICEVOX:白上虎太郎",
     "pattern": "オークション訴求型",
     "scheduled_at": "2026-12-20T23:06:34.533378+09:00",
-    "status": "awaiting_approval",
+    "status": "superseded",
     "attempts": 0,
     "error": null
   },
@@ -7698,7 +7698,7 @@
     "text": "えっ、ディッキーズが300円スタート！？\nディッキーズ ダック地のペインターパンツ（黒）\nワタリ34cm・裾幅24cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Dickies #ディッキーズ #古着 #古着男子 #古着コーデ #ペインターパンツ\n音声：VOICEVOX:白上虎太郎",
     "pattern": "価格訴求型",
     "scheduled_at": "2026-12-20T23:06:34.534725+09:00",
-    "status": "awaiting_approval",
+    "status": "superseded",
     "attempts": 0,
     "error": null
   },
@@ -7916,6 +7916,45 @@
     "text": "USA製のカーハート！\nカーハート キャンバス地のカーゴパンツ\nワタリ32cm・裾幅24cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #カーゴパンツ\n音声：VOICEVOX:白上虎太郎",
     "pattern": "希少性訴求型",
     "scheduled_at": "2026-12-21T07:58:13.397846+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "912f57da",
+    "item_id": "m38372552444",
+    "platform": "tiktok",
+    "variant_key": "2026-12-20T10:02:13",
+    "video": "outputs/m38372552444/furugikun_m38372552444.mp4",
+    "text": "えっ、カーハートが300円スタート！？\nカーハート ダック地のダブルニーカーゴパンツ（黒）\nワタリ33cm・裾幅23cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #ダブルニーカーゴパンツ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "価格訴求型",
+    "scheduled_at": "2026-12-21T19:07:39.888005+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "9537ecc6",
+    "item_id": "m66621873516",
+    "platform": "tiktok",
+    "variant_key": "2026-12-20T10:05:09",
+    "video": "outputs/m66621873516/furugikun_m66621873516.mp4",
+    "text": "このディッキーズ、いくらから始まると思う？\nディッキーズ ダック地のペインターパンツ（ブラウン）\nワタリ31cm・裾幅22.5cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Dickies #ディッキーズ #古着 #古着男子 #古着コーデ #ペインターパンツ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "問いかけ型",
+    "scheduled_at": "2026-12-21T19:07:39.893501+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "3b78b843",
+    "item_id": "m77835920207",
+    "platform": "tiktok",
+    "variant_key": "2026-12-20T10:07:39",
+    "video": "outputs/m77835920207/furugikun_m77835920207.mp4",
+    "text": "ちょ、ちょっと待って…\nディッキーズ ダック地のペインターパンツ（黒）\nワタリ34cm・裾幅24cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Dickies #ディッキーズ #古着 #古着男子 #古着コーデ #ペインターパンツ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "コメディ型",
+    "scheduled_at": "2026-12-21T19:07:39.895597+09:00",
     "status": "awaiting_approval",
     "attempts": 0,
     "error": null

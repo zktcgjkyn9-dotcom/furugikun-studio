@@ -1,6 +1,6 @@
 {
-  "pattern": "auction",
-  "pattern_name": "オークション訴求型",
+  "pattern": "question",
+  "pattern_name": "問いかけ型",
   "candidates": [
     "price",
     "question",
@@ -11,7 +11,7 @@
     "hype"
   ],
   "speaker": "白上虎太郎",
-  "total_sec": 19.02,
+  "total_sec": 22.82,
   "bgm": {
     "type": "auto",
     "bpm": 88,
@@ -19,21 +19,21 @@
   },
   "scenes": [
     {
-      "gesture": "hook",
-      "kind": "hook",
-      "voice": "オークション、12月20日の20時09分まで！",
-      "caption": "オークション\n12月20日の20時09分まで！",
-      "expr": "驚き",
-      "style": "わーい",
+      "gesture": "think",
+      "kind": "think",
+      "voice": "このディッキーズ、いくらから始まると思う？",
+      "caption": "このディッキーズ\nいくらから？",
+      "expr": "困り顔",
+      "style": "ふつう",
       "speed": 1.1,
-      "intonation": 1.25,
+      "intonation": 1.4,
       "volume": 1.0,
       "pause": 0.18,
       "telop": "big",
       "shot": "full",
       "sfx": "pop",
       "start": 0.35,
-      "end": 3.9553333333333334
+      "end": 3.4433333333333334
     },
     {
       "gesture": "point",
@@ -49,31 +49,31 @@
       "telop": "sub",
       "shot": "full2",
       "sfx": "whoosh",
-      "start": 4.1353333333333335,
-      "end": 7.452666666666667
+      "start": 3.6233333333333335,
+      "end": 6.940666666666667
     },
     {
-      "gesture": "push",
-      "kind": "push",
-      "voice": "一押しは、ブラウンダックの、いい色落ち！",
-      "caption": "一押しは\nブラウンダックの色落ち！",
-      "expr": "自信のある表情",
+      "gesture": "explain",
+      "kind": "explain",
+      "voice": "ワタリ31センチ、裾幅22.5センチの、太めシルエット。",
+      "caption": "ワタリ31cm・裾幅22.5cm\n太めシルエット",
+      "expr": "通常",
       "style": "ふつう",
-      "speed": 1.1,
-      "intonation": 1.35,
+      "speed": 1.08,
+      "intonation": 1.1,
       "volume": 1.0,
       "pause": 0.18,
       "telop": "sub",
-      "shot": "knee",
-      "sfx": "ding",
-      "start": 7.632666666666667,
-      "end": 10.992666666666667
+      "shot": "full3",
+      "sfx": null,
+      "start": 7.120666666666667,
+      "end": 12.411333333333333
     },
     {
       "gesture": "price",
       "kind": "price",
-      "voice": "300円スタートで、参加できる！",
-      "caption": "¥300スタート\n参加できる！",
+      "voice": "正解は、300円スタート！",
+      "caption": "正解は\n¥300スタート！",
       "expr": "驚き",
       "style": "わーい",
       "speed": 1.0,
@@ -83,13 +83,30 @@
       "telop": "price",
       "shot": "full",
       "sfx": "drum",
-      "start": 11.442666666666666,
-      "end": 14.12
+      "start": 12.861333333333333,
+      "end": 15.389333333333333
     },
     {
       "gesture": "call",
       "kind": "call",
-      "voice": "終わる前に、プロフのリンクからチェックしてね！",
+      "voice": "当たった人は、コメントで教えて！",
+      "caption": "当たったら\nコメントで！",
+      "expr": "笑顔",
+      "style": "わーい",
+      "speed": 1.1,
+      "intonation": 1.4,
+      "volume": 1.0,
+      "pause": 0.18,
+      "telop": "sub",
+      "shot": "full",
+      "sfx": null,
+      "start": 15.569333333333333,
+      "end": 18.00133333333333
+    },
+    {
+      "gesture": "call",
+      "kind": "call",
+      "voice": "気になったら、プロフのリンクからチェックしてね！",
       "caption": "プロフのリンクから\nチェック！",
       "expr": "笑顔",
       "style": "ふつう",
@@ -100,8 +117,8 @@
       "telop": "sub",
       "shot": "full",
       "sfx": null,
-      "start": 14.37,
-      "end": 17.39933333333333
+      "start": 18.25133333333333,
+      "end": 21.206
     },
     {
       "gesture": "bye",
@@ -117,8 +134,8 @@
       "telop": "sub",
       "shot": "full",
       "sfx": null,
-      "start": 17.59933333333333,
-      "end": 18.217999999999996
+      "start": 21.406,
+      "end": 22.024666666666665
     }
   ],
   "chips": {
