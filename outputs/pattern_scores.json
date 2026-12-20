@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T07:58:13+09:00",
+  "updated": "2026-12-20T12:46:50+09:00",
   "by_pattern": {
     "price": {
       "name": "価格訴求型",
@@ -13,9 +13,9 @@
       "name": "問いかけ型",
       "videos": 77,
       "posted": 0,
-      "sold": 66,
-      "like_gain": 601,
-      "bids": 1219
+      "sold": 67,
+      "like_gain": 602,
+      "bids": 1226
     },
     "comedy": {
       "name": "コメディ型",
