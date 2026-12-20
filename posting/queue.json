@@ -7877,7 +7877,7 @@
     "text": "このカーハート、いくらから始まると思う？\nカーハート ツイル地のペインターパンツ\nワタリ29cm・裾幅22cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #ペインターパンツ\n音声：VOICEVOX:白上虎太郎",
     "pattern": "問いかけ型",
     "scheduled_at": "2026-12-21T07:58:13.392161+09:00",
-    "status": "awaiting_approval",
+    "status": "superseded",
     "attempts": 0,
     "error": null
   },
@@ -7916,7 +7916,7 @@
     "text": "USA製のカーハート！\nカーハート キャンバス地のカーゴパンツ\nワタリ32cm・裾幅24cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #カーゴパンツ\n音声：VOICEVOX:白上虎太郎",
     "pattern": "希少性訴求型",
     "scheduled_at": "2026-12-21T07:58:13.397846+09:00",
-    "status": "awaiting_approval",
+    "status": "superseded",
     "attempts": 0,
     "error": null
   },
@@ -8199,6 +8199,32 @@
     "text": "えっ、カーハートが300円スタート！？\nカーハート キャンバス地のカーゴパンツ（ネイビー）\nワタリ32cm・裾幅24cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #カーゴパンツ\n音声：VOICEVOX:白上虎太郎",
     "pattern": "価格訴求型",
     "scheduled_at": "2026-12-22T05:06:48.630142+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "cff2be4d",
+    "item_id": "m42012330677",
+    "platform": "tiktok",
+    "variant_key": "2026-12-20T23:09:32",
+    "video": "outputs/m42012330677/furugikun_m42012330677.mp4",
+    "text": "このディテール、見て！\nカーハート ツイル地のペインターパンツ\nワタリ29cm・裾幅22cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #ペインターパンツ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "ディテール型",
+    "scheduled_at": "2026-12-22T08:12:22.201370+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "2034dbec",
+    "item_id": "m81388778185",
+    "platform": "tiktok",
+    "variant_key": "2026-12-20T23:12:21",
+    "video": "outputs/m81388778185/furugikun_m81388778185.mp4",
+    "text": "USA製のカーハート！\nカーハート キャンバス地のカーゴパンツ\nワタリ32cm・裾幅24cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #カーゴパンツ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "希少性訴求型",
+    "scheduled_at": "2026-12-22T08:12:22.208912+09:00",
     "status": "awaiting_approval",
     "attempts": 0,
     "error": null
