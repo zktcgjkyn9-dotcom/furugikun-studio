@@ -1,6 +1,6 @@
 {
-  "pattern": "question",
-  "pattern_name": "問いかけ型",
+  "pattern": "price",
+  "pattern_name": "価格訴求型",
   "candidates": [
     "price",
     "question",
@@ -11,7 +11,7 @@
     "hype"
   ],
   "speaker": "白上虎太郎",
-  "total_sec": 21.44,
+  "total_sec": 24.57,
   "bgm": {
     "type": "auto",
     "bpm": 84,
@@ -19,21 +19,21 @@
   },
   "scenes": [
     {
-      "gesture": "think",
-      "kind": "think",
-      "voice": "このカーハート、いくらから始まると思う？",
-      "caption": "このカーハート\nいくらから？",
-      "expr": "困り顔",
-      "style": "ふつう",
-      "speed": 1.1,
-      "intonation": 1.4,
-      "volume": 1.0,
+      "gesture": "hook",
+      "kind": "hook",
+      "voice": "えっ、カーハートが、300円スタート！？",
+      "caption": "カーハートが\n300円スタート！？",
+      "expr": "驚き",
+      "style": "わーい",
+      "speed": 1.05,
+      "intonation": 1.6,
+      "volume": 1.15,
       "pause": 0.18,
       "telop": "big",
       "shot": "full",
       "sfx": "pop",
       "start": 0.35,
-      "end": 3.454
+      "end": 3.816666666666667
     },
     {
       "gesture": "point",
@@ -49,8 +49,8 @@
       "telop": "sub",
       "shot": "full2",
       "sfx": "whoosh",
-      "start": 3.6340000000000003,
-      "end": 6.0553333333333335
+      "start": 3.996666666666667,
+      "end": 6.418
     },
     {
       "gesture": "explain",
@@ -66,14 +66,31 @@
       "telop": "sub",
       "shot": "full3",
       "sfx": null,
-      "start": 6.235333333333333,
-      "end": 11.024666666666667
+      "start": 6.598,
+      "end": 11.387333333333334
+    },
+    {
+      "gesture": "detail",
+      "kind": "detail",
+      "voice": "一押しは、ベージュの、いい色落ち！",
+      "caption": "一押しは\nベージュの色落ち！",
+      "expr": "自信のある表情",
+      "style": "ふつう",
+      "speed": 1.1,
+      "intonation": 1.35,
+      "volume": 1.0,
+      "pause": 0.18,
+      "telop": "sub",
+      "shot": "knee",
+      "sfx": "shutter",
+      "start": 11.567333333333334,
+      "end": 14.500666666666667
     },
     {
       "gesture": "price",
       "kind": "price",
-      "voice": "正解は、300円スタート！",
-      "caption": "正解は\n¥300スタート！",
+      "voice": "この価格から狙えるチャンス、見逃せない！",
+      "caption": "¥300から\n狙える！",
       "expr": "驚き",
       "style": "わーい",
       "speed": 1.0,
@@ -83,30 +100,13 @@
       "telop": "price",
       "shot": "full",
       "sfx": "drum",
-      "start": 11.474666666666666,
-      "end": 14.002666666666666
+      "start": 14.950666666666667,
+      "end": 17.969333333333335
     },
     {
       "gesture": "call",
       "kind": "call",
-      "voice": "当たった人は、コメントで教えて！",
-      "caption": "当たったら\nコメントで！",
-      "expr": "笑顔",
-      "style": "わーい",
-      "speed": 1.1,
-      "intonation": 1.4,
-      "volume": 1.0,
-      "pause": 0.18,
-      "telop": "sub",
-      "shot": "full",
-      "sfx": null,
-      "start": 14.182666666666666,
-      "end": 16.614666666666665
-    },
-    {
-      "gesture": "call",
-      "kind": "call",
-      "voice": "気になったら、プロフのリンクからチェックしてね！",
+      "voice": "カーハートをお得に狙うなら、ふるぎコム！プロフのリンクからチェック！",
       "caption": "プロフのリンクから\nチェック！",
       "expr": "笑顔",
       "style": "ふつう",
@@ -117,8 +117,8 @@
       "telop": "sub",
       "shot": "full",
       "sfx": null,
-      "start": 16.864666666666665,
-      "end": 19.819333333333333
+      "start": 18.219333333333335,
+      "end": 22.955333333333336
     },
     {
       "gesture": "bye",
@@ -134,8 +134,8 @@
       "telop": "sub",
       "shot": "full",
       "sfx": null,
-      "start": 20.019333333333332,
-      "end": 20.637999999999998
+      "start": 23.155333333333335,
+      "end": 23.774
     }
   ],
   "chips": {
