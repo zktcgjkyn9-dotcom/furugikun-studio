@@ -8391,7 +8391,7 @@
     "text": "えっ、カーハートが300円スタート！？\nカーハート ダック地のペインターパンツ（モス）\nワタリ34cm・裾幅24.5cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #ペインターパンツ\n音声：VOICEVOX:白上虎太郎",
     "pattern": "価格訴求型",
     "scheduled_at": "2026-12-23T15:03:31.334263+09:00",
-    "status": "awaiting_approval",
+    "status": "superseded",
     "attempts": 0,
     "error": null
   },
@@ -8752,6 +8752,44 @@
     "text": "ヴィンテージのカーハート！\nカーハート ダック地のペインターパンツ\nワタリ35cm・裾幅24.5cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #ペインターパンツ\n音声：VOICEVOX:白上虎太郎",
     "pattern": "希少性訴求型",
     "scheduled_at": "2026-12-24T11:26:35.489619+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "72e190df",
+    "item_id": "m19382318301",
+    "platform": "tiktok",
+    "variant_key": "2026-12-23T08:40:29",
+    "video": "outputs/m19382318301/furugikun_m19382318301.mp4",
+    "text": "このカーハート、いくらから始まると思う？\nカーハート ダック地のペインターパンツ（モス）\nワタリ34cm・裾幅24.5cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #ペインターパンツ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "問いかけ型",
+    "scheduled_at": "2026-12-24T17:42:56.929436+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "e7550900",
+    "item_id": "m63165711009",
+    "platform": "tiktok",
+    "variant_key": "2026-12-23T08:42:56",
+    "video": "outputs/m63165711009/furugikun_m63165711009.mp4",
+    "text": "今日の一着はこれ！\nPRADA ナイロン地のファッション レディース バッグ ショルダーバッグ ショルダーバッグ（黒）\n気になったらプロフのリンクからチェック！\n\n#PRADA #古着 #古着男子 #古着コーデ #ファッションレディースバッグショルダーバッグショルダーバッグ #メルカリ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "商品紹介型",
+    "scheduled_at": "2026-12-24T17:42:56.937953+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "7d7e8f6e",
+    "item_id": "m63165711009",
+    "platform": "x",
+    "variant_key": "2026-12-23T08:42:56",
+    "angle": "特徴",
+    "text": "PRADA ナイロン地のファッション レディース バッグ ショルダーバッグ ショルダーバッグ（黒）\nhttps://jp.mercari.com/item/m63165711009 #古着 #PRADA",
+    "scheduled_at": "2026-12-24T21:00:00+09:00",
     "status": "awaiting_approval",
     "attempts": 0,
     "error": null
