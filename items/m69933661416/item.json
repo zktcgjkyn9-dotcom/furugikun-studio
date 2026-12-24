@@ -23,18 +23,19 @@
     "色落ち",
     "擦れ"
   ],
-  "price_yen": 400,
+  "price_yen": 1100,
   "status": "on_sale",
   "api_status": "on_sale",
-  "num_likes": 5,
+  "num_likes": 16,
   "num_comments": 0,
   "sale_type": "auction",
   "start_price_yen": 300,
-  "highest_bid_yen": 400,
-  "total_bids": 2,
+  "highest_bid_yen": 1100,
+  "total_bids": 9,
   "auction_state": "STATE_ONGOING",
   "auction_end": "2026-12-25T20:45+09:00",
   "bgm": "auto",
   "description_raw": "他にも出品中です→#古着コム\n-------------------------------------------------\nCarhartt ダック オーバーオール／ワークパンツ・ビンテージ\n\n耐久性に優れた厚手のダック生地と、ヴィンテージならではの風合いが魅力の1着です。\n\n【サイズ】\nウエスト:86cm\n股上:33cm\n股下:72.5cm\nワタリ:31cm\n裾幅:24.5cm\n\n【特徴】\n• ブランド：Carhartt（カーハート）\n• 素材：厚手で丈夫なダック地\n• 状態：写真をご確認ください。\n• 着こなし：アメカジ、ワーク、ストリート、古着MIXなど幅広く活躍\n\n注意事項\n・中古・ヴィンテージ品です。神経質な方は購入をご遠慮ください。\n・経年による色落ちや擦れ等は、ヴィンテージならではの風合いとしてご理解ください。\n\n管理番号:159",
-  "fetched_at": "2026-12-24T02:05:11+09:00"
+  "fetched_at": "2026-12-24T22:20:09+09:00",
+  "manual_override": []
 }
