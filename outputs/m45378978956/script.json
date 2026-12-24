@@ -1,6 +1,6 @@
 {
-  "pattern": "price",
-  "pattern_name": "価格訴求型",
+  "pattern": "hype",
+  "pattern_name": "テンション型",
   "candidates": [
     "price",
     "rare",
@@ -12,7 +12,7 @@
     "intro"
   ],
   "speaker": "白上虎太郎",
-  "total_sec": 25.51,
+  "total_sec": 19.12,
   "bgm": {
     "type": "auto",
     "bpm": 88,
@@ -22,36 +22,36 @@
     {
       "gesture": "hook",
       "kind": "hook",
-      "voice": "えっ、ディッキーズが、300円スタート！？",
-      "caption": "ディッキーズが\n300円スタート！？",
+      "voice": "うわっ、これ、アツい！",
+      "caption": "これ、アツい！",
       "expr": "驚き",
       "style": "わーい",
-      "speed": 1.05,
-      "intonation": 1.6,
-      "volume": 1.15,
+      "speed": 1.15,
+      "intonation": 1.7,
+      "volume": 1.2,
       "pause": 0.18,
       "telop": "big",
       "shot": "full",
       "sfx": "pop",
       "start": 0.35,
-      "end": 3.774
+      "end": 2.408666666666667
     },
     {
       "gesture": "point",
       "kind": "point",
-      "voice": "ディッキーズの、ダック地のダブルニーペインターパンツ。",
-      "caption": "ディッキーズ\nダック地のダブルニーペインターパンツ",
-      "expr": "通常",
-      "style": "ふつう",
-      "speed": 1.1,
-      "intonation": 1.25,
+      "voice": "ディッキーズの、ダブルニー！",
+      "caption": "ディッキーズの\nダブルニー！",
+      "expr": "自信のある表情",
+      "style": "わーい",
+      "speed": 1.12,
+      "intonation": 1.5,
       "volume": 1.0,
       "pause": 0.18,
       "telop": "sub",
-      "shot": "full2",
+      "shot": "full",
       "sfx": "whoosh",
-      "start": 3.954,
-      "end": 7.346
+      "start": 2.588666666666667,
+      "end": 4.444666666666667
     },
     {
       "gesture": "explain",
@@ -65,14 +65,14 @@
       "volume": 1.0,
       "pause": 0.18,
       "telop": "sub",
-      "shot": "full3",
+      "shot": "full2",
       "sfx": null,
-      "start": 7.526,
-      "end": 12.294
+      "start": 4.624666666666667,
+      "end": 9.392666666666667
     },
     {
-      "gesture": "detail",
-      "kind": "detail",
+      "gesture": "push",
+      "kind": "push",
       "voice": "一押しは、ダックの、いい色落ち！",
       "caption": "一押しは\nダックの色落ち！",
       "expr": "自信のある表情",
@@ -83,15 +83,15 @@
       "pause": 0.18,
       "telop": "sub",
       "shot": "knee",
-      "sfx": "shutter",
-      "start": 12.474,
-      "end": 15.460666666666667
+      "sfx": "ding",
+      "start": 9.572666666666667,
+      "end": 12.559333333333333
     },
     {
       "gesture": "price",
       "kind": "price",
-      "voice": "この価格から狙えるチャンス、見逃せない！",
-      "caption": "¥300から\n狙える！",
+      "voice": "しかも、300円スタート！",
+      "caption": "¥300スタート！",
       "expr": "驚き",
       "style": "わーい",
       "speed": 1.0,
@@ -101,25 +101,25 @@
       "telop": "price",
       "shot": "full",
       "sfx": "drum",
-      "start": 15.910666666666666,
-      "end": 18.929333333333332
+      "start": 13.009333333333332,
+      "end": 15.270666666666665
     },
     {
       "gesture": "call",
       "kind": "call",
-      "voice": "ディッキーズをお得に狙うなら、ふるぎコム！プロフのリンクからチェック！",
-      "caption": "プロフのリンクから\nチェック！",
+      "voice": "気になったら、今すぐチェック！",
+      "caption": "今すぐチェック！",
       "expr": "笑顔",
-      "style": "ふつう",
+      "style": "わーい",
       "speed": 1.1,
-      "intonation": 1.3,
+      "intonation": 1.5,
       "volume": 1.0,
-      "pause": 0.25,
+      "pause": 0.18,
       "telop": "sub",
       "shot": "full",
       "sfx": null,
-      "start": 19.179333333333332,
-      "end": 23.894
+      "start": 15.450666666666665,
+      "end": 17.498666666666665
     },
     {
       "gesture": "bye",
@@ -135,8 +135,8 @@
       "telop": "sub",
       "shot": "full",
       "sfx": null,
-      "start": 24.093999999999998,
-      "end": 24.712666666666664
+      "start": 17.698666666666664,
+      "end": 18.31733333333333
     }
   ],
   "chips": {

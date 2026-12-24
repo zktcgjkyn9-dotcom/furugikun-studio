@@ -8661,7 +8661,7 @@
     "text": "えっ、ディッキーズが300円スタート！？\nディッキーズ ダック地のダブルニーペインターパンツ\nワタリ27cm・裾幅20cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Dickies #ディッキーズ #古着 #古着男子 #古着コーデ #ダブルニーペインターパンツ\n音声：VOICEVOX:白上虎太郎",
     "pattern": "価格訴求型",
     "scheduled_at": "2026-12-24T11:26:35.475372+09:00",
-    "status": "awaiting_approval",
+    "status": "superseded",
     "attempts": 0,
     "error": null
   },
@@ -8713,7 +8713,7 @@
     "text": "ヴィンテージのディッキーズ！\nディッキーズ ダック地のペインターパンツ（ブラウン）\nワタリ30cm・裾幅23cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Dickies #ディッキーズ #古着 #古着男子 #古着コーデ #ペインターパンツ\n音声：VOICEVOX:白上虎太郎",
     "pattern": "希少性訴求型",
     "scheduled_at": "2026-12-24T11:26:35.482221+09:00",
-    "status": "awaiting_approval",
+    "status": "superseded",
     "attempts": 0,
     "error": null
   },
@@ -9035,6 +9035,32 @@
     "text": "USA製のカーハート！\nカーハート ツイル地のつなぎ\nワタリ33cm・裾幅26cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #つなぎ\n音声：VOICEVOX:白上虎太郎",
     "pattern": "希少性訴求型",
     "scheduled_at": "2026-12-25T08:18:22.660160+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "97f46595",
+    "item_id": "m45378978956",
+    "platform": "tiktok",
+    "variant_key": "2026-12-24T05:05:44",
+    "video": "outputs/m45378978956/furugikun_m45378978956.mp4",
+    "text": "これ、アツい！\nディッキーズ ダック地のダブルニーペインターパンツ\nワタリ27cm・裾幅20cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Dickies #ディッキーズ #古着 #古着男子 #古着コーデ #ダブルニーペインターパンツ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "テンション型",
+    "scheduled_at": "2026-12-25T14:09:03.593024+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "4d968577",
+    "item_id": "m70061213862",
+    "platform": "tiktok",
+    "variant_key": "2026-12-24T05:09:03",
+    "video": "outputs/m70061213862/furugikun_m70061213862.mp4",
+    "text": "えっ、ディッキーズが300円スタート！？\nディッキーズ ダック地のペインターパンツ（ブラウン）\nワタリ30cm・裾幅23cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Dickies #ディッキーズ #古着 #古着男子 #古着コーデ #ペインターパンツ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "価格訴求型",
+    "scheduled_at": "2026-12-25T14:09:03.603005+09:00",
     "status": "awaiting_approval",
     "attempts": 0,
     "error": null
