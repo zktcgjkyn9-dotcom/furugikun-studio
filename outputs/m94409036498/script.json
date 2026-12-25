@@ -1,6 +1,6 @@
 {
-  "pattern": "rare",
-  "pattern_name": "希少性訴求型",
+  "pattern": "price",
+  "pattern_name": "価格訴求型",
   "candidates": [
     "price",
     "rare",
@@ -12,7 +12,7 @@
     "hype"
   ],
   "speaker": "白上虎太郎",
-  "total_sec": 23.86,
+  "total_sec": 24.56,
   "bgm": {
     "type": "auto",
     "bpm": 96,
@@ -22,25 +22,25 @@
     {
       "gesture": "hook",
       "kind": "hook",
-      "voice": "USA製の、カーハート！",
-      "caption": "USA製の\nカーハート！",
+      "voice": "えっ、カーハートが、300円スタート！？",
+      "caption": "カーハートが\n300円スタート！？",
       "expr": "驚き",
       "style": "わーい",
-      "speed": 1.1,
-      "intonation": 1.55,
-      "volume": 1.0,
+      "speed": 1.05,
+      "intonation": 1.6,
+      "volume": 1.15,
       "pause": 0.18,
       "telop": "big",
       "shot": "full",
       "sfx": "pop",
       "start": 0.35,
-      "end": 2.622
+      "end": 3.816666666666667
     },
     {
-      "gesture": "hold",
-      "kind": "hold",
-      "voice": "ツイル地のつなぎ。古着ならではの一本。",
-      "caption": "ツイル地のつなぎ\n古着ならではの一本",
+      "gesture": "point",
+      "kind": "point",
+      "voice": "カーハートの、ツイル地のつなぎ。",
+      "caption": "カーハート\nツイル地のつなぎ",
       "expr": "通常",
       "style": "ふつう",
       "speed": 1.1,
@@ -50,25 +50,8 @@
       "telop": "sub",
       "shot": "full2",
       "sfx": "whoosh",
-      "start": 2.802,
-      "end": 5.746
-    },
-    {
-      "gesture": "detail",
-      "kind": "detail",
-      "voice": "タグまわりも、チェックしてみて。",
-      "caption": "タグまわりも\nチェック",
-      "expr": "通常",
-      "style": "ふつう",
-      "speed": 1.1,
-      "intonation": 1.25,
-      "volume": 1.0,
-      "pause": 0.18,
-      "telop": "sub",
-      "shot": "top",
-      "sfx": "shutter",
-      "start": 5.926,
-      "end": 8.091333333333333
+      "start": 3.996666666666667,
+      "end": 6.236666666666667
     },
     {
       "gesture": "explain",
@@ -84,14 +67,31 @@
       "telop": "sub",
       "shot": "full3",
       "sfx": null,
-      "start": 8.271333333333333,
-      "end": 13.295333333333332
+      "start": 6.416666666666667,
+      "end": 11.440666666666667
+    },
+    {
+      "gesture": "detail",
+      "kind": "detail",
+      "voice": "一押しは、ツイルの、いい色落ち！",
+      "caption": "一押しは\nツイルの色落ち！",
+      "expr": "自信のある表情",
+      "style": "ふつう",
+      "speed": 1.1,
+      "intonation": 1.35,
+      "volume": 1.0,
+      "pause": 0.18,
+      "telop": "sub",
+      "shot": "knee",
+      "sfx": "shutter",
+      "start": 11.620666666666667,
+      "end": 14.49
     },
     {
       "gesture": "price",
       "kind": "price",
-      "voice": "なんと、300円スタート！",
-      "caption": "¥300スタート！",
+      "voice": "この価格から狙えるチャンス、見逃せない！",
+      "caption": "¥300から\n狙える！",
       "expr": "驚き",
       "style": "わーい",
       "speed": 1.0,
@@ -101,30 +101,13 @@
       "telop": "price",
       "shot": "full",
       "sfx": "drum",
-      "start": 13.745333333333331,
-      "end": 15.953333333333331
+      "start": 14.94,
+      "end": 17.958666666666666
     },
     {
       "gesture": "call",
       "kind": "call",
-      "voice": "細かい状態は、写真でチェックしてね！",
-      "caption": "細かい状態は\n写真でチェック！",
-      "expr": "笑顔",
-      "style": "ふつう",
-      "speed": 1.1,
-      "intonation": 1.25,
-      "volume": 1.0,
-      "pause": 0.25,
-      "telop": "sub",
-      "shot": "full",
-      "sfx": null,
-      "start": 16.203333333333333,
-      "end": 19.040666666666667
-    },
-    {
-      "gesture": "call",
-      "kind": "call",
-      "voice": "気になったら、プロフのリンクからチェックしてね！",
+      "voice": "カーハートをお得に狙うなら、ふるぎコム！プロフのリンクからチェック！",
       "caption": "プロフのリンクから\nチェック！",
       "expr": "笑顔",
       "style": "ふつう",
@@ -135,8 +118,8 @@
       "telop": "sub",
       "shot": "full",
       "sfx": null,
-      "start": 19.290666666666667,
-      "end": 22.245333333333335
+      "start": 18.208666666666666,
+      "end": 22.944666666666667
     },
     {
       "gesture": "bye",
@@ -152,8 +135,8 @@
       "telop": "sub",
       "shot": "full",
       "sfx": null,
-      "start": 22.445333333333334,
-      "end": 23.064
+      "start": 23.144666666666666,
+      "end": 23.763333333333332
     }
   ],
   "chips": {
