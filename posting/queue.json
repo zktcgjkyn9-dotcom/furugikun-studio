@@ -9151,7 +9151,7 @@
     "text": "このカーハート、いくらから始まると思う？\nカーハート つなぎ（モス）\nワタリ34cm・裾幅26cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #つなぎ\n音声：VOICEVOX:白上虎太郎",
     "pattern": "問いかけ型",
     "scheduled_at": "2027-01-23T19:30:00+09:00",
-    "status": "awaiting_approval",
+    "status": "superseded",
     "attempts": 0,
     "error": null
   },
@@ -9163,7 +9163,7 @@
     "angle": "終了告知",
     "text": "⏰ 12月26日の20時30分終了\nカーハート つなぎ（モス）（300円スタート）\nhttps://jp.mercari.com/item/m28852378282 #古着 #Carhartt",
     "scheduled_at": "2026-12-26T08:30:00+09:00",
-    "status": "awaiting_approval",
+    "status": "superseded",
     "attempts": 0,
     "error": null
   },
@@ -9176,7 +9176,7 @@
     "text": "えっ、カーハートが300円スタート！？\nカーハート ダック地のつなぎ\nワタリ35cm・裾幅25cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #つなぎ\n音声：VOICEVOX:白上虎太郎",
     "pattern": "価格訴求型",
     "scheduled_at": "2026-12-26T05:03:27.541069+09:00",
-    "status": "awaiting_approval",
+    "status": "superseded",
     "attempts": 0,
     "error": null
   },
@@ -9188,7 +9188,7 @@
     "angle": "特徴",
     "text": "カーハート ダック地のつなぎ\nワタリ35cm・裾幅25cm。いい色落ちが出てます。\nhttps://jp.mercari.com/item/m50573512203 #古着 #Carhartt",
     "scheduled_at": "2026-12-26T12:30:00+09:00",
-    "status": "awaiting_approval",
+    "status": "superseded",
     "attempts": 0,
     "error": null
   },
@@ -9214,7 +9214,7 @@
     "text": "これ、アツい！\nカーハート ダック地のつなぎ（黒）\nワタリ31cm・裾幅23cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #つなぎ\n音声：VOICEVOX:白上虎太郎",
     "pattern": "テンション型",
     "scheduled_at": "2026-12-26T05:03:27.551747+09:00",
-    "status": "awaiting_approval",
+    "status": "superseded",
     "attempts": 0,
     "error": null
   },
@@ -9266,6 +9266,45 @@
     "text": "えっ、カーハートが300円スタート！？\nカーハート ツイル地のつなぎ\nワタリ33cm・裾幅26cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #つなぎ\n音声：VOICEVOX:白上虎太郎",
     "pattern": "価格訴求型",
     "scheduled_at": "2026-12-26T09:11:53.293159+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "ddf39ffb",
+    "item_id": "m28852378282",
+    "platform": "tiktok",
+    "variant_key": "2026-12-25T19:40:06",
+    "video": "outputs/m28852378282/furugikun_m28852378282.mp4",
+    "text": "これ、アツい！\nカーハート つなぎ（モス）\nワタリ34cm・裾幅26cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #つなぎ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "テンション型",
+    "scheduled_at": "2027-01-24T19:30:00+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "4c9018d6",
+    "item_id": "m50573512203",
+    "platform": "tiktok",
+    "variant_key": "2026-12-25T19:41:46",
+    "video": "outputs/m50573512203/furugikun_m50573512203.mp4",
+    "text": "このカーハート、いくらから始まると思う？\nカーハート ダック地のつなぎ\nワタリ35cm・裾幅25cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #つなぎ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "問いかけ型",
+    "scheduled_at": "2026-12-27T04:43:44.204626+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "cb03c141",
+    "item_id": "m73006000889",
+    "platform": "tiktok",
+    "variant_key": "2026-12-25T19:43:43",
+    "video": "outputs/m73006000889/furugikun_m73006000889.mp4",
+    "text": "えっ、カーハートが300円スタート！？\nカーハート ダック地のつなぎ（黒）\nワタリ31cm・裾幅23cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #つなぎ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "価格訴求型",
+    "scheduled_at": "2026-12-27T04:43:44.208552+09:00",
     "status": "awaiting_approval",
     "attempts": 0,
     "error": null
