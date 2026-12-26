@@ -9433,5 +9433,57 @@
     "status": "awaiting_approval",
     "attempts": 0,
     "error": null
+  },
+  {
+    "id": "e36ee7db",
+    "item_id": "m18944013001",
+    "platform": "tiktok",
+    "variant_key": "2026-12-26T23:32:16",
+    "video": "outputs/m18944013001/furugikun_m18944013001.mp4",
+    "text": "えっ、リーバイスが300円スタート！？\nリーバイス デニム地のジーンズ その他\nワタリ29cm・裾幅20cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Levi's #リーバイス #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "価格訴求型",
+    "scheduled_at": "2026-12-28T08:41:04.415362+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "600638fe",
+    "item_id": "m71274137188",
+    "platform": "tiktok",
+    "variant_key": "2026-12-26T23:34:57",
+    "video": "outputs/m71274137188/furugikun_m71274137188.mp4",
+    "text": "このカーハート、いくらから始まると思う？\nカーハート デニム地のつなぎ\nワタリ30cm・裾幅25cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #つなぎ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "問いかけ型",
+    "scheduled_at": "2026-12-28T08:41:04.425509+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "d9e51cc6",
+    "item_id": "m73163858259",
+    "platform": "tiktok",
+    "variant_key": "2026-12-26T23:37:59",
+    "video": "outputs/m73163858259/furugikun_m73163858259.mp4",
+    "text": "USA製のカーハート！\nカーハート デニム地のジーンズ その他（タン）\nワタリ36cm・裾幅23cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "希少性訴求型",
+    "scheduled_at": "2026-12-28T08:41:04.426203+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "284579e2",
+    "item_id": "m93491228379",
+    "platform": "tiktok",
+    "variant_key": "2026-12-26T23:41:04",
+    "video": "outputs/m93491228379/furugikun_m93491228379.mp4",
+    "text": "えっ、カーハートが300円スタート！？\nカーハート ダック地のつなぎ\nワタリ32cm・裾幅25cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Carhartt #カーハート #古着 #古着男子 #古着コーデ #つなぎ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "価格訴求型",
+    "scheduled_at": "2026-12-28T08:41:04.430659+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
   }
 ]
