@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T13:34:10+09:00",
+  "updated": "2026-12-27T21:46:39+09:00",
   "by_pattern": {
     "question": {
       "name": "問いかけ型",
@@ -62,7 +62,7 @@
       "videos": 2,
       "posted": 0,
       "sold": 0,
-      "like_gain": 2,
+      "like_gain": 3,
       "bids": 0
     }
   },
