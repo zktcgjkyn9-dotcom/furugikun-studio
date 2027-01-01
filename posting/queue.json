@@ -9776,7 +9776,7 @@
     "text": "えっ、リーバイスが300円スタート！？\nリーバイス デニム地のジーンズ その他\nワタリ29cm・裾幅19.5cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Levi's #リーバイス #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
     "pattern": "価格訴求型",
     "scheduled_at": "2027-01-29T19:30:00+09:00",
-    "status": "awaiting_approval",
+    "status": "superseded",
     "attempts": 0,
     "error": null
   },
@@ -9788,7 +9788,7 @@
     "angle": "お得",
     "text": "リーバイスを300円から狙えるチャンス。\nデニム地のジーンズ その他／ワタリ29cm・裾幅19.5cm\nhttps://jp.mercari.com/item/m20112279035 #古着 #Levi's",
     "scheduled_at": "2027-01-01T08:30:00+09:00",
-    "status": "awaiting_approval",
+    "status": "superseded",
     "attempts": 0,
     "error": null
   },
@@ -9801,7 +9801,7 @@
     "text": "このディッキーズ、いくらから始まると思う？\nディッキーズ ダック地のつなぎ\nワタリ32cm・裾幅72cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Dickies #ディッキーズ #古着 #古着男子 #古着コーデ #つなぎ\n音声：VOICEVOX:白上虎太郎",
     "pattern": "問いかけ型",
     "scheduled_at": "2027-01-30T19:30:00+09:00",
-    "status": "awaiting_approval",
+    "status": "superseded",
     "attempts": 0,
     "error": null
   },
@@ -9813,7 +9813,7 @@
     "angle": "お得",
     "text": "ディッキーズを300円から狙えるチャンス。\nダック地のつなぎ／ワタリ32cm・裾幅72cm\nhttps://jp.mercari.com/item/m46540728158 #古着 #Dickies",
     "scheduled_at": "2027-01-01T12:30:00+09:00",
-    "status": "awaiting_approval",
+    "status": "superseded",
     "attempts": 0,
     "error": null
   },
@@ -9826,7 +9826,7 @@
     "text": "これ、アツい！\nディッキーズ ダック地のつなぎ（黒）\nワタリ35cm・裾幅24cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Dickies #ディッキーズ #古着 #古着男子 #古着コーデ #つなぎ\n音声：VOICEVOX:白上虎太郎",
     "pattern": "テンション型",
     "scheduled_at": "2027-01-02T04:53:26.130640+09:00",
-    "status": "awaiting_approval",
+    "status": "superseded",
     "attempts": 0,
     "error": null
   },
@@ -9838,7 +9838,7 @@
     "angle": "人気",
     "text": "ディッキーズのダブルニー、出品しました。\nダック地のつなぎ／300円スタート\nhttps://jp.mercari.com/item/m64172923540 #古着 #Dickies",
     "scheduled_at": "2027-01-01T21:00:00+09:00",
-    "status": "awaiting_approval",
+    "status": "superseded",
     "attempts": 0,
     "error": null
   },
@@ -9851,7 +9851,7 @@
     "text": "えっ、リーバイスが300円スタート！？\nリーバイス デニム地のジーンズ その他\nワタリ29cm・裾幅20.5cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Levi's #リーバイス #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
     "pattern": "価格訴求型",
     "scheduled_at": "2027-01-02T04:53:26.134054+09:00",
-    "status": "awaiting_approval",
+    "status": "superseded",
     "attempts": 0,
     "error": null
   },
@@ -9863,6 +9863,70 @@
     "angle": "価格",
     "text": "【300円スタート】\nリーバイス デニム地のジーンズ その他\nこの価格から狙えます。\nhttps://jp.mercari.com/item/m77326564861 #古着 #Levi's",
     "scheduled_at": "2027-01-02T08:30:00+09:00",
+    "status": "superseded",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "75ab5772",
+    "item_id": "m20112279035",
+    "platform": "tiktok",
+    "variant_key": "2027-01-01T18:06:42",
+    "video": "outputs/m20112279035/furugikun_m20112279035.mp4",
+    "text": "ヴィンテージのリーバイス！\nリーバイス デニム地のジーンズ その他\nワタリ29cm・裾幅19.5cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Levi's #リーバイス #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "希少性訴求型",
+    "scheduled_at": "2027-01-31T19:30:00+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "caa84b5f",
+    "item_id": "m20112279035",
+    "platform": "x",
+    "variant_key": "2027-01-01T18:06:42",
+    "angle": "お得",
+    "text": "リーバイスを300円から狙えるチャンス。\nデニム地のジーンズ その他／ワタリ29cm・裾幅19.5cm\nhttps://jp.mercari.com/item/m20112279035 #古着 #Levi's",
+    "scheduled_at": "2027-01-02T12:30:00+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "5e089bcd",
+    "item_id": "m46540728158",
+    "platform": "tiktok",
+    "variant_key": "2027-01-01T18:09:25",
+    "video": "outputs/m46540728158/furugikun_m46540728158.mp4",
+    "text": "このディッキーズ、いくらから始まると思う？\nディッキーズ ダック地のつなぎ\nワタリ32cm・裾幅72cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Dickies #ディッキーズ #古着 #古着男子 #古着コーデ #つなぎ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "問いかけ型",
+    "scheduled_at": "2027-01-03T03:15:43.650262+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "6f686d7a",
+    "item_id": "m64172923540",
+    "platform": "tiktok",
+    "variant_key": "2027-01-01T18:12:34",
+    "video": "outputs/m64172923540/furugikun_m64172923540.mp4",
+    "text": "えっ、ディッキーズが300円スタート！？\nディッキーズ ダック地のつなぎ（黒）\nワタリ35cm・裾幅24cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Dickies #ディッキーズ #古着 #古着男子 #古着コーデ #つなぎ\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "価格訴求型",
+    "scheduled_at": "2027-01-03T03:15:43.657685+09:00",
+    "status": "awaiting_approval",
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "c803aea5",
+    "item_id": "m77326564861",
+    "platform": "tiktok",
+    "variant_key": "2027-01-01T18:15:43",
+    "video": "outputs/m77326564861/furugikun_m77326564861.mp4",
+    "text": "ヴィンテージのリーバイス！\nリーバイス デニム地のジーンズ その他\nワタリ29cm・裾幅20.5cm\n▶ 300円スタート\n気になったらプロフのリンクからチェック！\n\n#Levi's #リーバイス #古着 #古着男子 #古着コーデ #ジーンズその他\n音声：VOICEVOX:白上虎太郎",
+    "pattern": "希少性訴求型",
+    "scheduled_at": "2027-01-03T03:15:43.663004+09:00",
     "status": "awaiting_approval",
     "attempts": 0,
     "error": null
